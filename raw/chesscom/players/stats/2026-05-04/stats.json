@@ -1,0 +1,8251 @@
+[
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1008,
+        "date": 1754312304,
+        "rd": 262
+      },
+      "best": {
+        "rating": 1200,
+        "date": 1464600099,
+        "game": "https://www.chess.com/game/daily/167769548"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 32219,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2803,
+        "date": 1777046138,
+        "rd": 46
+      },
+      "best": {
+        "rating": 2908,
+        "date": 1598722377,
+        "game": "https://www.chess.com/game/live/100717441951"
+      },
+      "record": {
+        "win": 138,
+        "loss": 68,
+        "draw": 115
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3088,
+        "date": 1763666520,
+        "rd": 47
+      },
+      "best": {
+        "rating": 3168,
+        "date": 1601841645,
+        "game": "https://www.chess.com/game/live/88532517589"
+      },
+      "record": {
+        "win": 270,
+        "loss": 211,
+        "draw": 67
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3235,
+        "date": 1777620833,
+        "rd": 42
+      },
+      "best": {
+        "rating": 3322,
+        "date": 1770971483,
+        "game": "https://www.chess.com/game/live/163849904547"
+      },
+      "record": {
+        "win": 4641,
+        "loss": 2278,
+        "draw": 1099
+      }
+    },
+    "fide": 2779,
+    "tactics": {
+      "highest": {
+        "rating": 2645,
+        "date": 1756875819
+      },
+      "lowest": {
+        "rating": 2419,
+        "date": 1764675253
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 77,
+        "score": 74
+      },
+      "daily": {
+        "total_attempts": 39,
+        "score": 36
+      }
+    },
+    "username": "lachesisQ"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2530,
+        "date": 1777803314,
+        "rd": 128
+      },
+      "best": {
+        "rating": 2591,
+        "date": 1744375097,
+        "game": "https://www.chess.com/game/daily/548484793"
+      },
+      "record": {
+        "win": 26,
+        "loss": 0,
+        "draw": 17,
+        "time_per_move": 7707,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2645,
+        "date": 1774722994,
+        "rd": 141
+      },
+      "best": {
+        "rating": 2645,
+        "date": 1774722994,
+        "game": "https://www.chess.com/game/daily/448677555"
+      },
+      "record": {
+        "win": 31,
+        "loss": 0,
+        "draw": 2,
+        "time_per_move": 7707,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2607,
+        "date": 1774293156,
+        "rd": 46
+      },
+      "best": {
+        "rating": 2943,
+        "date": 1631119109,
+        "game": "https://www.chess.com/game/live/24855760175"
+      },
+      "record": {
+        "win": 100,
+        "loss": 36,
+        "draw": 50
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2831,
+        "date": 1750757758,
+        "rd": 49
+      },
+      "best": {
+        "rating": 3044,
+        "date": 1622535814,
+        "game": "https://www.chess.com/game/live/115658387491"
+      },
+      "record": {
+        "win": 43,
+        "loss": 16,
+        "draw": 10
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3026,
+        "date": 1777610798,
+        "rd": 48
+      },
+      "best": {
+        "rating": 3049,
+        "date": 1707189499,
+        "game": "https://www.chess.com/game/live/5720912364"
+      },
+      "record": {
+        "win": 981,
+        "loss": 428,
+        "draw": 239
+      }
+    },
+    "fide": 2628,
+    "tactics": {
+      "highest": {
+        "rating": 2803,
+        "date": 1756881419
+      },
+      "lowest": {
+        "rating": 2584,
+        "date": 1762167656
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 67,
+        "score": 64
+      }
+    },
+    "username": "FormerProdigy"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1357,
+        "date": 1692520166,
+        "rd": 214
+      },
+      "best": {
+        "rating": 1517,
+        "date": 1584194527,
+        "game": "https://www.chess.com/game/daily/254172792"
+      },
+      "record": {
+        "win": 2,
+        "loss": 1,
+        "draw": 0,
+        "time_per_move": 3610,
+        "timeout_percent": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1848,
+        "date": 1715588490,
+        "rd": 97
+      },
+      "best": {
+        "rating": 1923,
+        "date": 1644242424,
+        "game": "https://www.chess.com/game/live/39274759229"
+      },
+      "record": {
+        "win": 1076,
+        "loss": 829,
+        "draw": 112
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1968,
+        "date": 1715589386,
+        "rd": 149
+      },
+      "best": {
+        "rating": 2050,
+        "date": 1715588965,
+        "game": "https://www.chess.com/game/live/16957548669"
+      },
+      "record": {
+        "win": 243,
+        "loss": 181,
+        "draw": 39
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 4108,
+        "date": 1777676730
+      },
+      "lowest": {
+        "rating": 3694,
+        "date": 1755606770
+      }
+    },
+    "puzzle_rush": {},
+    "username": "HangendePion"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2456,
+        "date": 1777769759,
+        "rd": 108
+      },
+      "best": {
+        "rating": 2469,
+        "date": 1769619399,
+        "game": "https://www.chess.com/game/daily/850390718"
+      },
+      "record": {
+        "win": 43,
+        "loss": 18,
+        "draw": 10,
+        "time_per_move": 53314,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2182,
+        "date": 1777780524,
+        "rd": 44
+      },
+      "best": {
+        "rating": 2240,
+        "date": 1776998896,
+        "game": "https://www.chess.com/game/live/167862795030"
+      },
+      "record": {
+        "win": 420,
+        "loss": 396,
+        "draw": 68
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1803,
+        "date": 1763988094,
+        "rd": 204
+      },
+      "record": {
+        "win": 0,
+        "loss": 2,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1993,
+        "date": 1777901312,
+        "rd": 22
+      },
+      "best": {
+        "rating": 2146,
+        "date": 1761010616,
+        "game": "https://www.chess.com/game/live/167558438126"
+      },
+      "record": {
+        "win": 10179,
+        "loss": 9763,
+        "draw": 818
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2602,
+        "date": 1755657539
+      },
+      "lowest": {
+        "rating": 2360,
+        "date": 1756685825
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 38,
+        "score": 37
+      }
+    },
+    "username": "JavaMeister1"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 942,
+        "date": 1772145777,
+        "rd": 189
+      },
+      "best": {
+        "rating": 942,
+        "date": 1767912557,
+        "game": "https://www.chess.com/game/daily/764654487"
+      },
+      "record": {
+        "win": 5,
+        "loss": 2,
+        "draw": 0,
+        "time_per_move": 5463,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 380,
+        "date": 1763375231,
+        "rd": 136
+      },
+      "best": {
+        "rating": 1064,
+        "date": 1642116337,
+        "game": "https://www.chess.com/game/live/35854222461"
+      },
+      "record": {
+        "win": 9,
+        "loss": 20,
+        "draw": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 117,
+        "date": 1777845136,
+        "rd": 28
+      },
+      "best": {
+        "rating": 640,
+        "date": 1642175628,
+        "game": "https://www.chess.com/game/live/70018329449"
+      },
+      "record": {
+        "win": 2613,
+        "loss": 4885,
+        "draw": 5
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 280,
+        "date": 1777671174,
+        "rd": 94
+      },
+      "best": {
+        "rating": 580,
+        "date": 1642193309,
+        "game": "https://www.chess.com/game/live/38780344923"
+      },
+      "record": {
+        "win": 73,
+        "loss": 187,
+        "draw": 3
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 1512,
+        "date": 1773906185
+      },
+      "lowest": {
+        "rating": 1305,
+        "date": 1758090494
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 17,
+        "score": 14
+      }
+    },
+    "username": "PetterHS"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2417,
+        "date": 1748817460,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2417,
+        "date": 1748817460,
+        "game": "https://www.chess.com/game/live/131410799765"
+      },
+      "record": {
+        "win": 12,
+        "loss": 9,
+        "draw": 4
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3400,
+        "date": 1777555469,
+        "rd": 16
+      },
+      "best": {
+        "rating": 3400,
+        "date": 1777555469,
+        "game": "https://www.chess.com/game/live/147267155870"
+      },
+      "record": {
+        "win": 6872,
+        "loss": 3570,
+        "draw": 451
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2867,
+        "date": 1777552826,
+        "rd": 23
+      },
+      "best": {
+        "rating": 3091,
+        "date": 1760631759,
+        "game": "https://www.chess.com/game/live/144298532466"
+      },
+      "record": {
+        "win": 2691,
+        "loss": 2692,
+        "draw": 616
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2461,
+        "date": 1706492475
+      },
+      "lowest": {
+        "rating": 2461,
+        "date": 1706492475
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 67,
+        "score": 64
+      }
+    },
+    "username": "WorriedEgg"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 331,
+        "date": 1775929125,
+        "rd": 279
+      },
+      "record": {
+        "win": 0,
+        "loss": 1,
+        "draw": 0,
+        "time_per_move": 11158,
+        "timeout_percent": 100
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 988,
+        "date": 1750554716,
+        "rd": 69
+      },
+      "best": {
+        "rating": 1129,
+        "date": 1748400778,
+        "game": "https://www.chess.com/game/daily/819844408"
+      },
+      "record": {
+        "win": 30,
+        "loss": 13,
+        "draw": 0,
+        "time_per_move": 11158,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2025,
+        "date": 1777567350,
+        "rd": 47
+      },
+      "best": {
+        "rating": 2038,
+        "date": 1777392236,
+        "game": "https://www.chess.com/game/live/166345976154"
+      },
+      "record": {
+        "win": 22,
+        "loss": 11,
+        "draw": 2
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2507,
+        "date": 1777685961,
+        "rd": 36
+      },
+      "best": {
+        "rating": 2881,
+        "date": 1751210611,
+        "game": "https://www.chess.com/game/live/143658011395"
+      },
+      "record": {
+        "win": 1385,
+        "loss": 1724,
+        "draw": 119
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2442,
+        "date": 1777821462,
+        "rd": 59
+      },
+      "best": {
+        "rating": 2590,
+        "date": 1744216878,
+        "game": "https://www.chess.com/game/live/142714211285"
+      },
+      "record": {
+        "win": 94,
+        "loss": 218,
+        "draw": 35
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2279,
+        "date": 1759496787
+      },
+      "lowest": {
+        "rating": 1969,
+        "date": 1776102934
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 44,
+        "score": 41
+      }
+    },
+    "username": "TheGreatSkibidiChesser"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2064,
+        "date": 1588686483,
+        "rd": 284
+      },
+      "best": {
+        "rating": 2064,
+        "date": 1403518452,
+        "game": "https://www.chess.com/game/daily/90432138"
+      },
+      "record": {
+        "win": 2,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 49253,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2814,
+        "date": 1777053189,
+        "rd": 46
+      },
+      "best": {
+        "rating": 2886,
+        "date": 1696016273,
+        "game": "https://www.chess.com/game/live/89585430569"
+      },
+      "record": {
+        "win": 100,
+        "loss": 45,
+        "draw": 88
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3178,
+        "date": 1769825989,
+        "rd": 45
+      },
+      "best": {
+        "rating": 3224,
+        "date": 1607804059,
+        "game": "https://www.chess.com/game/live/88977722693"
+      },
+      "record": {
+        "win": 1467,
+        "loss": 681,
+        "draw": 219
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3238,
+        "date": 1776185738,
+        "rd": 46
+      },
+      "best": {
+        "rating": 3296,
+        "date": 1763488290,
+        "game": "https://www.chess.com/game/live/146910206033"
+      },
+      "record": {
+        "win": 2204,
+        "loss": 785,
+        "draw": 538
+      }
+    },
+    "fide": 2780,
+    "tactics": {
+      "highest": {
+        "rating": 3170,
+        "date": 1763854046
+      },
+      "lowest": {
+        "rating": 2722,
+        "date": 1760030816
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 89,
+        "score": 86
+      }
+    },
+    "username": "LyonBeast"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 910,
+        "date": 1771571318,
+        "rd": 258
+      },
+      "best": {
+        "rating": 910,
+        "date": 1767733261,
+        "game": "https://www.chess.com/game/daily/911546429"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 1080,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 999,
+        "date": 1771568910,
+        "rd": 268
+      },
+      "best": {
+        "rating": 1000,
+        "date": 1525306928,
+        "game": "https://www.chess.com/game/daily/914618401"
+      },
+      "record": {
+        "win": 2,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 1080,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1787,
+        "date": 1726899368,
+        "rd": 22
+      },
+      "best": {
+        "rating": 1915,
+        "date": 1713764245,
+        "game": "https://www.chess.com/game/live/108685846011"
+      },
+      "record": {
+        "win": 6124,
+        "loss": 5933,
+        "draw": 351
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1662,
+        "date": 1742323753,
+        "rd": 247
+      },
+      "record": {
+        "win": 0,
+        "loss": 1,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1994,
+        "date": 1777873771,
+        "rd": 34
+      },
+      "best": {
+        "rating": 1995,
+        "date": 1774947705,
+        "game": "https://www.chess.com/game/live/168207831662"
+      },
+      "record": {
+        "win": 7880,
+        "loss": 7560,
+        "draw": 533
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2496,
+        "date": 1773912564
+      },
+      "lowest": {
+        "rating": 1723,
+        "date": 1755620545
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 51,
+        "score": 48
+      },
+      "daily": {
+        "total_attempts": 44,
+        "score": 41
+      }
+    },
+    "username": "Wasabae"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2457,
+        "date": 1777817829,
+        "rd": 119
+      },
+      "best": {
+        "rating": 2503,
+        "date": 1730248468,
+        "game": "https://www.chess.com/game/daily/892856407"
+      },
+      "record": {
+        "win": 68,
+        "loss": 17,
+        "draw": 29,
+        "time_per_move": 21036,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 777,
+        "date": 1629409654,
+        "rd": 337
+      },
+      "best": {
+        "rating": 1200,
+        "date": 1445301456,
+        "game": "https://www.chess.com/game/daily/351828359"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 1,
+        "time_per_move": 21036,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1451,
+        "date": 1682036357,
+        "rd": 212
+      },
+      "best": {
+        "rating": 1451,
+        "date": 1682036357,
+        "game": "https://www.chess.com/game/live/1392341956"
+      },
+      "record": {
+        "win": 14,
+        "loss": 3,
+        "draw": 1
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 707,
+        "date": 1682036503,
+        "rd": 237
+      },
+      "best": {
+        "rating": 1746,
+        "date": 1676256969,
+        "game": "https://www.chess.com/game/live/69995657057"
+      },
+      "record": {
+        "win": 3,
+        "loss": 3,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1300,
+        "date": 1682036781,
+        "rd": 316
+      },
+      "best": {
+        "rating": 1378,
+        "date": 1452481041,
+        "game": "https://www.chess.com/game/live/1418546388"
+      },
+      "record": {
+        "win": 7,
+        "loss": 5,
+        "draw": 0
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2412,
+        "date": 1774917594
+      },
+      "lowest": {
+        "rating": 2095,
+        "date": 1767578201
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 26,
+        "score": 25
+      }
+    },
+    "username": "vkrasi01"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2811,
+        "date": 1777705618,
+        "rd": 45
+      },
+      "best": {
+        "rating": 2845,
+        "date": 1773094714,
+        "game": "https://www.chess.com/game/live/166376686232"
+      },
+      "record": {
+        "win": 384,
+        "loss": 71,
+        "draw": 35
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3012,
+        "date": 1773615727,
+        "rd": 41
+      },
+      "best": {
+        "rating": 3041,
+        "date": 1772089801,
+        "game": "https://www.chess.com/game/live/165998451370"
+      },
+      "record": {
+        "win": 456,
+        "loss": 321,
+        "draw": 59
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3128,
+        "date": 1777782960,
+        "rd": 27
+      },
+      "best": {
+        "rating": 3173,
+        "date": 1772658964,
+        "game": "https://www.chess.com/game/live/165857078510"
+      },
+      "record": {
+        "win": 8301,
+        "loss": 5611,
+        "draw": 1627
+      }
+    },
+    "fide": 2603,
+    "tactics": {
+      "highest": {
+        "rating": 2628,
+        "date": 1366894767
+      },
+      "lowest": {
+        "rating": 2628,
+        "date": 1366894767
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 58,
+        "score": 55
+      }
+    },
+    "username": "LPSupi"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1061,
+        "date": 1777881824,
+        "rd": 85
+      },
+      "best": {
+        "rating": 1699,
+        "date": 1512892803,
+        "game": "https://www.chess.com/game/daily/162294822"
+      },
+      "record": {
+        "win": 194,
+        "loss": 121,
+        "draw": 9,
+        "time_per_move": 141128,
+        "timeout_percent": 50
+      },
+      "tournament": {
+        "points": 0,
+        "withdraw": 0,
+        "count": 2,
+        "highest_finish": 36
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1214,
+        "date": 1776765604,
+        "rd": 95
+      },
+      "best": {
+        "rating": 1604,
+        "date": 1472244360,
+        "game": "https://www.chess.com/game/live/1771408602"
+      },
+      "record": {
+        "win": 68,
+        "loss": 69,
+        "draw": 8
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 863,
+        "date": 1776865876,
+        "rd": 45
+      },
+      "best": {
+        "rating": 1295,
+        "date": 1476093195,
+        "game": "https://www.chess.com/game/live/2350002486"
+      },
+      "record": {
+        "win": 940,
+        "loss": 919,
+        "draw": 78
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1000,
+        "date": 1776766309,
+        "rd": 69
+      },
+      "best": {
+        "rating": 1361,
+        "date": 1476184480,
+        "game": "https://www.chess.com/game/live/107036424037"
+      },
+      "record": {
+        "win": 646,
+        "loss": 608,
+        "draw": 84
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 1973,
+        "date": 1469355022
+      },
+      "lowest": {
+        "rating": 1973,
+        "date": 1469355022
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 35,
+        "score": 34
+      }
+    },
+    "username": "shiver84"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2916,
+        "date": 1777222923,
+        "rd": 44
+      },
+      "best": {
+        "rating": 2977,
+        "date": 1675704852,
+        "game": "https://www.chess.com/game/live/121539623527"
+      },
+      "record": {
+        "win": 116,
+        "loss": 31,
+        "draw": 100
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3257,
+        "date": 1774724368,
+        "rd": 37
+      },
+      "best": {
+        "rating": 3390,
+        "date": 1679941589,
+        "game": "https://www.chess.com/game/live/70204459381"
+      },
+      "record": {
+        "win": 1427,
+        "loss": 470,
+        "draw": 217
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3377,
+        "date": 1776095739,
+        "rd": 42
+      },
+      "best": {
+        "rating": 3401,
+        "date": 1758304720,
+        "game": "https://www.chess.com/game/live/164018985881"
+      },
+      "record": {
+        "win": 4666,
+        "loss": 1041,
+        "draw": 803
+      }
+    },
+    "fide": 2882,
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1282856720
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1282856720
+      }
+    },
+    "puzzle_rush": {},
+    "username": "MagnusCarlsen"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2098,
+        "date": 1777382930,
+        "rd": 146
+      },
+      "best": {
+        "rating": 2263,
+        "date": 1724679316,
+        "game": "https://www.chess.com/game/daily/695367485"
+      },
+      "record": {
+        "win": 6,
+        "loss": 4,
+        "draw": 0,
+        "time_per_move": 23,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2410,
+        "date": 1777382930,
+        "rd": 212
+      },
+      "best": {
+        "rating": 2410,
+        "date": 1777382930,
+        "game": "https://www.chess.com/game/daily/695345239"
+      },
+      "record": {
+        "win": 11,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 23,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2156,
+        "date": 1777196479,
+        "rd": 49
+      },
+      "record": {
+        "win": 9,
+        "loss": 5,
+        "draw": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2225,
+        "date": 1724678771,
+        "rd": 205
+      },
+      "record": {
+        "win": 5,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2421,
+        "date": 1777196955,
+        "rd": 107
+      },
+      "best": {
+        "rating": 2421,
+        "date": 1777196955,
+        "game": "https://www.chess.com/game/live/118417734263"
+      },
+      "record": {
+        "win": 7,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 1153,
+        "date": 1777637432
+      },
+      "lowest": {
+        "rating": 1081,
+        "date": 1777196192
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 35,
+        "score": 32
+      }
+    },
+    "username": "AdelinaADLINA"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 1752,
+        "date": 1736170373,
+        "rd": 28
+      },
+      "best": {
+        "rating": 1752,
+        "date": 1736170373,
+        "game": "https://www.chess.com/game/live/125590776565"
+      },
+      "record": {
+        "win": 171,
+        "loss": 158,
+        "draw": 18
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1415,
+        "date": 1769862620,
+        "rd": 36
+      },
+      "best": {
+        "rating": 1606,
+        "date": 1660228182,
+        "game": "https://www.chess.com/game/live/16050913513"
+      },
+      "record": {
+        "win": 3202,
+        "loss": 3213,
+        "draw": 201
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1708,
+        "date": 1769872367,
+        "rd": 71
+      },
+      "best": {
+        "rating": 1780,
+        "date": 1731257178,
+        "game": "https://www.chess.com/game/live/124996135283"
+      },
+      "record": {
+        "win": 733,
+        "loss": 718,
+        "draw": 71
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 4129,
+        "date": 1777801817
+      },
+      "lowest": {
+        "rating": 3528,
+        "date": 1755762482
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 146,
+        "score": 143
+      }
+    },
+    "username": "Natalia_Lubicka777"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2656,
+        "date": 1774463369,
+        "rd": 42
+      },
+      "best": {
+        "rating": 2685,
+        "date": 1774286361,
+        "game": "https://www.chess.com/game/live/83962289889"
+      },
+      "record": {
+        "win": 81,
+        "loss": 41,
+        "draw": 66
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3064,
+        "date": 1773011864,
+        "rd": 35
+      },
+      "best": {
+        "rating": 3211,
+        "date": 1661749600,
+        "game": "https://www.chess.com/game/live/37501221787"
+      },
+      "record": {
+        "win": 1733,
+        "loss": 1626,
+        "draw": 316
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3168,
+        "date": 1777824727,
+        "rd": 29
+      },
+      "best": {
+        "rating": 3287,
+        "date": 1770932467,
+        "game": "https://www.chess.com/game/live/145756495786"
+      },
+      "record": {
+        "win": 4394,
+        "loss": 3339,
+        "draw": 1295
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2448,
+        "date": 1609393492
+      },
+      "lowest": {
+        "rating": 2448,
+        "date": 1609393492
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 78,
+        "score": 75
+      }
+    },
+    "username": "NikoTheodorou"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 1481,
+        "date": 1777886248,
+        "rd": 68
+      },
+      "best": {
+        "rating": 1481,
+        "date": 1777886248,
+        "game": "https://www.chess.com/game/live/168038662068"
+      },
+      "record": {
+        "win": 21,
+        "loss": 11,
+        "draw": 1
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1420,
+        "date": 1774019285,
+        "rd": 94
+      },
+      "best": {
+        "rating": 1453,
+        "date": 1771584853,
+        "game": "https://www.chess.com/game/live/164953214440"
+      },
+      "record": {
+        "win": 7,
+        "loss": 6,
+        "draw": 1
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 3888,
+        "date": 1770722222
+      },
+      "lowest": {
+        "rating": 416,
+        "date": 1771246131
+      }
+    },
+    "puzzle_rush": {},
+    "username": "ElCrazyKnight"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1612,
+        "date": 1715952934,
+        "rd": 97
+      },
+      "best": {
+        "rating": 1845,
+        "date": 1497577204,
+        "game": "https://www.chess.com/game/daily/183371622"
+      },
+      "record": {
+        "win": 183,
+        "loss": 127,
+        "draw": 29,
+        "time_per_move": 40174,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1455,
+        "date": 1530111008,
+        "rd": 211
+      },
+      "record": {
+        "win": 0,
+        "loss": 0,
+        "draw": 2,
+        "time_per_move": 40174,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2466,
+        "date": 1774207127,
+        "rd": 46
+      },
+      "best": {
+        "rating": 2528,
+        "date": 1600906685,
+        "game": "https://www.chess.com/game/live/168518073527"
+      },
+      "record": {
+        "win": 50,
+        "loss": 30,
+        "draw": 9
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3020,
+        "date": 1777477294,
+        "rd": 38
+      },
+      "best": {
+        "rating": 3183,
+        "date": 1759856371,
+        "game": "https://www.chess.com/game/live/144016242456"
+      },
+      "record": {
+        "win": 13549,
+        "loss": 12442,
+        "draw": 1494
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2885,
+        "date": 1777476794,
+        "rd": 45
+      },
+      "best": {
+        "rating": 3184,
+        "date": 1765402717,
+        "game": "https://www.chess.com/game/live/146283578758"
+      },
+      "record": {
+        "win": 6180,
+        "loss": 5862,
+        "draw": 1041
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2656,
+        "date": 1758325683
+      },
+      "lowest": {
+        "rating": 2542,
+        "date": 1757892141
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 82,
+        "score": 79
+      }
+    },
+    "username": "aa175"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2779,
+        "date": 1777135687,
+        "rd": 44
+      },
+      "best": {
+        "rating": 2806,
+        "date": 1776959994,
+        "game": "https://www.chess.com/game/live/141283301926"
+      },
+      "record": {
+        "win": 206,
+        "loss": 89,
+        "draw": 83
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3218,
+        "date": 1777139382,
+        "rd": 35
+      },
+      "best": {
+        "rating": 3402,
+        "date": 1633019792,
+        "game": "https://www.chess.com/game/live/70764127331"
+      },
+      "record": {
+        "win": 14622,
+        "loss": 7272,
+        "draw": 1832
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3351,
+        "date": 1777845850,
+        "rd": 34
+      },
+      "best": {
+        "rating": 3365,
+        "date": 1777843377,
+        "game": "https://www.chess.com/game/live/149860696747"
+      },
+      "record": {
+        "win": 16987,
+        "loss": 9058,
+        "draw": 3119
+      }
+    },
+    "fide": 2620,
+    "tactics": {
+      "highest": {
+        "rating": 2722,
+        "date": 1333645859
+      },
+      "lowest": {
+        "rating": 2722,
+        "date": 1333645859
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 83,
+        "score": 80
+      }
+    },
+    "username": "nihalsarin"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1239,
+        "date": 1777842638,
+        "rd": 37
+      },
+      "best": {
+        "rating": 1944,
+        "date": 1480452536,
+        "game": "https://www.chess.com/game/daily/349777299"
+      },
+      "record": {
+        "win": 13169,
+        "loss": 3263,
+        "draw": 1116,
+        "time_per_move": 274400,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1551,
+        "date": 1751451837,
+        "rd": 150
+      },
+      "best": {
+        "rating": 1733,
+        "date": 1539586784,
+        "game": "https://www.chess.com/game/live/3144061238"
+      },
+      "record": {
+        "win": 166,
+        "loss": 37,
+        "draw": 8
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1035,
+        "date": 1611395182,
+        "rd": 184
+      },
+      "best": {
+        "rating": 1200,
+        "date": 1514102400,
+        "game": "https://www.chess.com/game/live/3146639466"
+      },
+      "record": {
+        "win": 4,
+        "loss": 14,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1128,
+        "date": 1769085075,
+        "rd": 41
+      },
+      "best": {
+        "rating": 1642,
+        "date": 1477656392,
+        "game": "https://www.chess.com/game/live/1897044823"
+      },
+      "record": {
+        "win": 553,
+        "loss": 410,
+        "draw": 41
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 4040,
+        "date": 1777872474
+      },
+      "lowest": {
+        "rating": 403,
+        "date": 1759846977
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 50,
+        "score": 47
+      }
+    },
+    "username": "karpof69"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2637,
+        "date": 1774465027,
+        "rd": 42
+      },
+      "best": {
+        "rating": 2692,
+        "date": 1590859547,
+        "game": "https://www.chess.com/game/live/167998216257"
+      },
+      "record": {
+        "win": 322,
+        "loss": 92,
+        "draw": 120
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3130,
+        "date": 1777552952,
+        "rd": 36
+      },
+      "best": {
+        "rating": 3269,
+        "date": 1772907704,
+        "game": "https://www.chess.com/game/live/166006814935"
+      },
+      "record": {
+        "win": 12469,
+        "loss": 4625,
+        "draw": 1233
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3150,
+        "date": 1777802394,
+        "rd": 27
+      },
+      "best": {
+        "rating": 3238,
+        "date": 1771538401,
+        "game": "https://www.chess.com/game/live/147534804517"
+      },
+      "record": {
+        "win": 10830,
+        "loss": 4993,
+        "draw": 2021
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2675,
+        "date": 1756836399
+      },
+      "lowest": {
+        "rating": 2050,
+        "date": 1768343285
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 94,
+        "score": 93
+      },
+      "daily": {
+        "total_attempts": 43,
+        "score": 40
+      }
+    },
+    "username": "Msb2"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2205,
+        "date": 1777896772,
+        "rd": 98
+      },
+      "best": {
+        "rating": 2205,
+        "date": 1774490043,
+        "game": "https://www.chess.com/game/daily/828513516"
+      },
+      "record": {
+        "win": 49,
+        "loss": 10,
+        "draw": 11,
+        "time_per_move": 7361,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 145,
+        "withdraw": 0,
+        "count": 2,
+        "highest_finish": 1
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2436,
+        "date": 1777745659,
+        "rd": 69
+      },
+      "best": {
+        "rating": 2454,
+        "date": 1765713315,
+        "game": "https://www.chess.com/game/daily/873931767"
+      },
+      "record": {
+        "win": 317,
+        "loss": 18,
+        "draw": 32,
+        "time_per_move": 7361,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 145,
+        "withdraw": 0,
+        "count": 2,
+        "highest_finish": 1
+      }
+    },
+    "fide": 2073,
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1724899522
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1724899522
+      }
+    },
+    "puzzle_rush": {},
+    "username": "InterlocularChess"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1771,
+        "date": 1769977836,
+        "rd": 286
+      },
+      "best": {
+        "rating": 1824,
+        "date": 1564930262,
+        "game": "https://www.chess.com/game/daily/230576064"
+      },
+      "record": {
+        "win": 53,
+        "loss": 8,
+        "draw": 2,
+        "time_per_move": 34147,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2129,
+        "date": 1768881429,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2335,
+        "date": 1650849873,
+        "game": "https://www.chess.com/game/live/18548978665"
+      },
+      "record": {
+        "win": 16,
+        "loss": 5,
+        "draw": 2
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2562,
+        "date": 1777829667,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2706,
+        "date": 1651104644,
+        "game": "https://www.chess.com/game/live/44851818709"
+      },
+      "record": {
+        "win": 7980,
+        "loss": 6057,
+        "draw": 931
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2533,
+        "date": 1751972944,
+        "rd": 48
+      },
+      "best": {
+        "rating": 2542,
+        "date": 1655048477,
+        "game": "https://www.chess.com/game/live/43291202187"
+      },
+      "record": {
+        "win": 660,
+        "loss": 493,
+        "draw": 69
+      }
+    },
+    "fide": 2350,
+    "tactics": {
+      "highest": {
+        "rating": 2444,
+        "date": 1420381998
+      },
+      "lowest": {
+        "rating": 2444,
+        "date": 1420381998
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 51,
+        "score": 48
+      }
+    },
+    "username": "vjbaker"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 951,
+        "date": 1753077911,
+        "rd": 286
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 1,
+        "time_per_move": 11434,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 601,
+        "date": 1758817623,
+        "rd": 36
+      },
+      "best": {
+        "rating": 617,
+        "date": 1651136284,
+        "game": "https://www.chess.com/game/live/145658962977"
+      },
+      "record": {
+        "win": 123,
+        "loss": 111,
+        "draw": 12
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 199,
+        "date": 1758612488,
+        "rd": 72
+      },
+      "best": {
+        "rating": 274,
+        "date": 1751509318,
+        "game": "https://www.chess.com/game/live/140815977638"
+      },
+      "record": {
+        "win": 19,
+        "loss": 18,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 449,
+        "date": 1760161380,
+        "rd": 38
+      },
+      "best": {
+        "rating": 457,
+        "date": 1759594393,
+        "game": "https://www.chess.com/game/live/144147902414"
+      },
+      "record": {
+        "win": 75,
+        "loss": 48,
+        "draw": 3
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 1337,
+        "date": 1758907956
+      },
+      "lowest": {
+        "rating": 1281,
+        "date": 1755600426
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 12,
+        "score": 9
+      }
+    },
+    "username": "greatmt0326"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2116,
+        "date": 1777894268,
+        "rd": 138
+      },
+      "best": {
+        "rating": 2272,
+        "date": 1776325626,
+        "game": "https://www.chess.com/game/daily/955617641"
+      },
+      "record": {
+        "win": 7,
+        "loss": 1,
+        "draw": 2,
+        "time_per_move": 10916,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 0,
+        "withdraw": 0,
+        "count": 3,
+        "highest_finish": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2341,
+        "date": 1777551623,
+        "rd": 106
+      },
+      "best": {
+        "rating": 2341,
+        "date": 1777551622,
+        "game": "https://www.chess.com/game/daily/957149515"
+      },
+      "record": {
+        "win": 17,
+        "loss": 1,
+        "draw": 2,
+        "time_per_move": 10916,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 0,
+        "withdraw": 0,
+        "count": 3,
+        "highest_finish": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1918,
+        "date": 1772831028,
+        "rd": 115
+      },
+      "best": {
+        "rating": 1918,
+        "date": 1772831028,
+        "game": "https://www.chess.com/game/live/165603382072"
+      },
+      "record": {
+        "win": 2,
+        "loss": 1,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1454,
+        "date": 1777877139,
+        "rd": 40
+      },
+      "best": {
+        "rating": 1999,
+        "date": 1693462556,
+        "game": "https://www.chess.com/game/live/87201009155"
+      },
+      "record": {
+        "win": 211,
+        "loss": 221,
+        "draw": 15
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2004,
+        "date": 1777345244
+      },
+      "lowest": {
+        "rating": 1703,
+        "date": 1767680022
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 44,
+        "score": 41
+      }
+    },
+    "username": "LukasChrastecky"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1047,
+        "date": 1769971296,
+        "rd": 113
+      },
+      "best": {
+        "rating": 1353,
+        "date": 1731957632,
+        "game": "https://www.chess.com/game/daily/689065609"
+      },
+      "record": {
+        "win": 31,
+        "loss": 12,
+        "draw": 0,
+        "time_per_move": 22467,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1069,
+        "date": 1755669641,
+        "rd": 79
+      },
+      "best": {
+        "rating": 1164,
+        "date": 1723899648,
+        "game": "https://www.chess.com/game/live/117229792561"
+      },
+      "record": {
+        "win": 120,
+        "loss": 56,
+        "draw": 7
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 768,
+        "date": 1770127406,
+        "rd": 115
+      },
+      "best": {
+        "rating": 1353,
+        "date": 1663122288,
+        "game": "https://www.chess.com/game/live/56860779787"
+      },
+      "record": {
+        "win": 323,
+        "loss": 265,
+        "draw": 7
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 742,
+        "date": 1776837423,
+        "rd": 79
+      },
+      "best": {
+        "rating": 1453,
+        "date": 1720555015,
+        "game": "https://www.chess.com/game/live/120474040949"
+      },
+      "record": {
+        "win": 428,
+        "loss": 264,
+        "draw": 35
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 1563,
+        "date": 1770750732
+      },
+      "lowest": {
+        "rating": 1531,
+        "date": 1770750746
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 20,
+        "score": 18
+      }
+    },
+    "username": "Noctacube"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 890,
+        "date": 1592190197,
+        "rd": 97
+      },
+      "best": {
+        "rating": 1821,
+        "date": 1394914764,
+        "game": "https://www.chess.com/game/daily/88864416"
+      },
+      "record": {
+        "win": 178,
+        "loss": 381,
+        "draw": 11,
+        "time_per_move": 40602,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 985,
+        "date": 1506824549,
+        "rd": 92
+      },
+      "best": {
+        "rating": 1409,
+        "date": 1502466793,
+        "game": "https://www.chess.com/game/daily/171655584"
+      },
+      "record": {
+        "win": 3,
+        "loss": 24,
+        "draw": 1,
+        "time_per_move": 40602,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1208,
+        "date": 1774762118,
+        "rd": 65
+      },
+      "best": {
+        "rating": 1698,
+        "date": 1470158403,
+        "game": "https://www.chess.com/game/live/958995132"
+      },
+      "record": {
+        "win": 962,
+        "loss": 923,
+        "draw": 48
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 746,
+        "date": 1776677258,
+        "rd": 26
+      },
+      "best": {
+        "rating": 1200,
+        "date": 1407049200,
+        "game": "https://www.chess.com/game/live/5318778619"
+      },
+      "record": {
+        "win": 651,
+        "loss": 720,
+        "draw": 6
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1089,
+        "date": 1777901324,
+        "rd": 26
+      },
+      "best": {
+        "rating": 1578,
+        "date": 1410367446,
+        "game": "https://www.chess.com/game/live/3675246636"
+      },
+      "record": {
+        "win": 5959,
+        "loss": 5930,
+        "draw": 243
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 1876,
+        "date": 1394561612
+      },
+      "lowest": {
+        "rating": 1876,
+        "date": 1394561612
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 16,
+        "score": 15
+      }
+    },
+    "username": "Toppo48"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2472,
+        "date": 1777587574,
+        "rd": 158
+      },
+      "best": {
+        "rating": 2575,
+        "date": 1711110262,
+        "game": "https://www.chess.com/game/daily/59057876"
+      },
+      "record": {
+        "win": 119,
+        "loss": 11,
+        "draw": 25,
+        "time_per_move": 140777,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1628,
+        "date": 1697591817,
+        "rd": 192
+      },
+      "best": {
+        "rating": 2311,
+        "date": 1604106222,
+        "game": "https://www.chess.com/game/live/6229427682"
+      },
+      "record": {
+        "win": 51,
+        "loss": 4,
+        "draw": 4
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1709,
+        "date": 1725477091,
+        "rd": 145
+      },
+      "best": {
+        "rating": 2019,
+        "date": 1462636135,
+        "game": "https://www.chess.com/game/live/1099288804"
+      },
+      "record": {
+        "win": 1617,
+        "loss": 910,
+        "draw": 78
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2144,
+        "date": 1686965388,
+        "rd": 179
+      },
+      "best": {
+        "rating": 2191,
+        "date": 1585586486,
+        "game": "https://www.chess.com/game/live/1697959055"
+      },
+      "record": {
+        "win": 997,
+        "loss": 310,
+        "draw": 52
+      }
+    },
+    "fide": 2320,
+    "tactics": {
+      "highest": {
+        "rating": 1982,
+        "date": 1244723951
+      },
+      "lowest": {
+        "rating": 1982,
+        "date": 1244723951
+      }
+    },
+    "puzzle_rush": {},
+    "username": "cschess"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 400,
+        "date": 1748183213,
+        "rd": 350
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 1395,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1093,
+        "date": 1777810801,
+        "rd": 35
+      },
+      "best": {
+        "rating": 1349,
+        "date": 1657284294,
+        "game": "https://www.chess.com/game/live/72820154713"
+      },
+      "record": {
+        "win": 2600,
+        "loss": 2607,
+        "draw": 328
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1001,
+        "date": 1751186508,
+        "rd": 197
+      },
+      "record": {
+        "win": 0,
+        "loss": 6,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 818,
+        "date": 1738845941,
+        "rd": 129
+      },
+      "best": {
+        "rating": 1083,
+        "date": 1661540152,
+        "game": "https://www.chess.com/game/live/128619801111"
+      },
+      "record": {
+        "win": 2,
+        "loss": 7,
+        "draw": 0
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 1668,
+        "date": 1775155659
+      },
+      "lowest": {
+        "rating": 1470,
+        "date": 1764498791
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 28,
+        "score": 25
+      }
+    },
+    "username": "Demachessmat"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1120,
+        "date": 1714894831,
+        "rd": 276
+      },
+      "record": {
+        "win": 0,
+        "loss": 9,
+        "draw": 0,
+        "time_per_move": 184282,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2369,
+        "date": 1770080344,
+        "rd": 50
+      },
+      "best": {
+        "rating": 2716,
+        "date": 1602635357,
+        "game": "https://www.chess.com/game/live/5580141750"
+      },
+      "record": {
+        "win": 6,
+        "loss": 1,
+        "draw": 1
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2967,
+        "date": 1776555270,
+        "rd": 46
+      },
+      "best": {
+        "rating": 3079,
+        "date": 1676608973,
+        "game": "https://www.chess.com/game/live/5986787073"
+      },
+      "record": {
+        "win": 3808,
+        "loss": 3274,
+        "draw": 382
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2718,
+        "date": 1762756734,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2930,
+        "date": 1629223655,
+        "game": "https://www.chess.com/game/live/4538934456"
+      },
+      "record": {
+        "win": 1155,
+        "loss": 951,
+        "draw": 164
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2318,
+        "date": 1436832385
+      },
+      "lowest": {
+        "rating": 2318,
+        "date": 1436832385
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 56,
+        "score": 53
+      }
+    },
+    "username": "12teen"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1187,
+        "date": 1679993876,
+        "rd": 240
+      },
+      "best": {
+        "rating": 1309,
+        "date": 1558414292,
+        "game": "https://www.chess.com/game/daily/223064386"
+      },
+      "record": {
+        "win": 1,
+        "loss": 1,
+        "draw": 0,
+        "time_per_move": 25576,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2771,
+        "date": 1776967376,
+        "rd": 47
+      },
+      "best": {
+        "rating": 2829,
+        "date": 1677181576,
+        "game": "https://www.chess.com/game/live/133724958675"
+      },
+      "record": {
+        "win": 169,
+        "loss": 80,
+        "draw": 84
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3323,
+        "date": 1777139877,
+        "rd": 25
+      },
+      "best": {
+        "rating": 3360,
+        "date": 1776532809,
+        "game": "https://www.chess.com/game/live/152699804687"
+      },
+      "record": {
+        "win": 9467,
+        "loss": 6138,
+        "draw": 1316
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3277,
+        "date": 1777396445,
+        "rd": 38
+      },
+      "best": {
+        "rating": 3277,
+        "date": 1772765536,
+        "game": "https://www.chess.com/game/live/162641223515"
+      },
+      "record": {
+        "win": 5092,
+        "loss": 3062,
+        "draw": 1092
+      }
+    },
+    "fide": 2778,
+    "tactics": {
+      "highest": {
+        "rating": 3316,
+        "date": 1777890076
+      },
+      "lowest": {
+        "rating": 2757,
+        "date": 1755588042
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 122,
+        "score": 119
+      }
+    },
+    "username": "GHANDEEVAM2003"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1572,
+        "date": 1776698677,
+        "rd": 108
+      },
+      "best": {
+        "rating": 1697,
+        "date": 1764070041,
+        "game": "https://www.chess.com/game/daily/764837007"
+      },
+      "record": {
+        "win": 106,
+        "loss": 29,
+        "draw": 21,
+        "time_per_move": 3647,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1356,
+        "date": 1683814745,
+        "rd": 35
+      },
+      "best": {
+        "rating": 1357,
+        "date": 1682970896,
+        "game": "https://www.chess.com/game/daily/506743173"
+      },
+      "record": {
+        "win": 96,
+        "loss": 25,
+        "draw": 13,
+        "time_per_move": 3647,
+        "timeout_percent": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 854,
+        "date": 1672669301,
+        "rd": 14
+      },
+      "best": {
+        "rating": 896,
+        "date": 1672664285,
+        "game": "https://www.chess.com/game/live/66403875969"
+      },
+      "record": {
+        "win": 1899,
+        "loss": 1897,
+        "draw": 47
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 851,
+        "date": 1673010394,
+        "rd": 48
+      },
+      "best": {
+        "rating": 1042,
+        "date": 1672851169,
+        "game": "https://www.chess.com/game/live/66659463333"
+      },
+      "record": {
+        "win": 21,
+        "loss": 29,
+        "draw": 1
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 4043,
+        "date": 1776540607
+      },
+      "lowest": {
+        "rating": 3441,
+        "date": 1755544794
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 98,
+        "score": 95
+      }
+    },
+    "username": "alainlar"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2219,
+        "date": 1777887689,
+        "rd": 175
+      },
+      "best": {
+        "rating": 2254,
+        "date": 1776602948,
+        "game": "https://www.chess.com/game/daily/320308928"
+      },
+      "record": {
+        "win": 510,
+        "loss": 154,
+        "draw": 110,
+        "time_per_move": 23337,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 0,
+        "withdraw": 3,
+        "count": 2,
+        "highest_finish": 1
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2327,
+        "date": 1777884783,
+        "rd": 198
+      },
+      "best": {
+        "rating": 2327,
+        "date": 1777884782,
+        "game": "https://www.chess.com/game/daily/149101498"
+      },
+      "record": {
+        "win": 205,
+        "loss": 32,
+        "draw": 20,
+        "time_per_move": 23337,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 0,
+        "withdraw": 3,
+        "count": 2,
+        "highest_finish": 1
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2020,
+        "date": 1775931603,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2112,
+        "date": 1603572322,
+        "game": "https://www.chess.com/game/live/129157994253"
+      },
+      "record": {
+        "win": 344,
+        "loss": 112,
+        "draw": 44
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2297,
+        "date": 1777416828,
+        "rd": 22
+      },
+      "best": {
+        "rating": 2508,
+        "date": 1775149485,
+        "game": "https://www.chess.com/game/live/144055811811"
+      },
+      "record": {
+        "win": 15141,
+        "loss": 13556,
+        "draw": 1033
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2335,
+        "date": 1777834322,
+        "rd": 34
+      },
+      "best": {
+        "rating": 2414,
+        "date": 1767806094,
+        "game": "https://www.chess.com/game/live/53888947911"
+      },
+      "record": {
+        "win": 6890,
+        "loss": 5309,
+        "draw": 465
+      }
+    },
+    "fide": 1871,
+    "tactics": {
+      "highest": {
+        "rating": 2569,
+        "date": 1776110002
+      },
+      "lowest": {
+        "rating": 1977,
+        "date": 1763187166
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 76,
+        "score": 73
+      }
+    },
+    "username": "Phlox"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1738,
+        "date": 1736099449,
+        "rd": 87
+      },
+      "best": {
+        "rating": 1738,
+        "date": 1420012031,
+        "game": "https://www.chess.com/game/daily/79901326"
+      },
+      "record": {
+        "win": 48,
+        "loss": 21,
+        "draw": 5,
+        "time_per_move": 11430,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1420,
+        "date": 1385657213,
+        "rd": 254
+      },
+      "best": {
+        "rating": 1420,
+        "date": 1385657213,
+        "game": "https://www.chess.com/game/daily/79844622"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 11430,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2399,
+        "date": 1628245730,
+        "rd": 179
+      },
+      "best": {
+        "rating": 2602,
+        "date": 1586531390,
+        "game": "https://www.chess.com/game/live/4707763142"
+      },
+      "record": {
+        "win": 13,
+        "loss": 4,
+        "draw": 1
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2803,
+        "date": 1766524585,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2884,
+        "date": 1705339872,
+        "game": "https://www.chess.com/game/live/3075656322"
+      },
+      "record": {
+        "win": 1183,
+        "loss": 1092,
+        "draw": 194
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2831,
+        "date": 1774563900,
+        "rd": 44
+      },
+      "best": {
+        "rating": 2955,
+        "date": 1667757484,
+        "game": "https://www.chess.com/game/live/25998636321"
+      },
+      "record": {
+        "win": 1480,
+        "loss": 1353,
+        "draw": 324
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2444,
+        "date": 1260047049
+      },
+      "lowest": {
+        "rating": 2444,
+        "date": 1260047049
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 49,
+        "score": 46
+      }
+    },
+    "username": "larso"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 693,
+        "date": 1758626386,
+        "rd": 144
+      },
+      "best": {
+        "rating": 1376,
+        "date": 1749903493,
+        "game": "https://www.chess.com/game/daily/822851246"
+      },
+      "record": {
+        "win": 4,
+        "loss": 6,
+        "draw": 0,
+        "time_per_move": 9309,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 702,
+        "date": 1777288258,
+        "rd": 33
+      },
+      "best": {
+        "rating": 1332,
+        "date": 1651412796,
+        "game": "https://www.chess.com/game/live/45150654987"
+      },
+      "record": {
+        "win": 363,
+        "loss": 365,
+        "draw": 47
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 488,
+        "date": 1777373498,
+        "rd": 30
+      },
+      "best": {
+        "rating": 570,
+        "date": 1755324637,
+        "game": "https://www.chess.com/game/live/167718668414"
+      },
+      "record": {
+        "win": 575,
+        "loss": 554,
+        "draw": 16
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 677,
+        "date": 1777901208,
+        "rd": 26
+      },
+      "best": {
+        "rating": 744,
+        "date": 1749190960,
+        "game": "https://www.chess.com/game/live/168126984766"
+      },
+      "record": {
+        "win": 623,
+        "loss": 593,
+        "draw": 81
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 1404,
+        "date": 1756377223
+      },
+      "lowest": {
+        "rating": 1287,
+        "date": 1757653553
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 6,
+        "score": 3
+      }
+    },
+    "username": "Shivanesan2003"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1199,
+        "date": 1770679149,
+        "rd": 296
+      },
+      "best": {
+        "rating": 2000,
+        "date": 1463142885,
+        "game": "https://www.chess.com/game/daily/215419438"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 3320,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2698,
+        "date": 1774459206,
+        "rd": 45
+      },
+      "best": {
+        "rating": 2939,
+        "date": 1600122773,
+        "game": "https://www.chess.com/game/live/41447362479"
+      },
+      "record": {
+        "win": 303,
+        "loss": 148,
+        "draw": 101
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3303,
+        "date": 1777748339,
+        "rd": 20
+      },
+      "best": {
+        "rating": 3431,
+        "date": 1767841224,
+        "game": "https://www.chess.com/game/live/166379579820"
+      },
+      "record": {
+        "win": 23030,
+        "loss": 9453,
+        "draw": 2105
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3213,
+        "date": 1777845850,
+        "rd": 30
+      },
+      "best": {
+        "rating": 3264,
+        "date": 1777599089,
+        "game": "https://www.chess.com/game/live/164035187663"
+      },
+      "record": {
+        "win": 11107,
+        "loss": 3416,
+        "draw": 1668
+      }
+    },
+    "fide": 2608,
+    "tactics": {
+      "highest": {
+        "rating": 2946,
+        "date": 1771892838
+      },
+      "lowest": {
+        "rating": 2824,
+        "date": 1758557513
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 75,
+        "score": 72
+      }
+    },
+    "username": "Oleksandr_Bortnyk"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2533,
+        "date": 1775489795,
+        "rd": 282
+      },
+      "best": {
+        "rating": 2681,
+        "date": 1256697114,
+        "game": "https://www.chess.com/game/daily/29977685"
+      },
+      "record": {
+        "win": 128,
+        "loss": 7,
+        "draw": 19,
+        "time_per_move": 17031,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1406,
+        "date": 1773456287,
+        "rd": 346
+      },
+      "best": {
+        "rating": 1406,
+        "date": 1773456287,
+        "game": "https://www.chess.com/game/daily/50865147"
+      },
+      "record": {
+        "win": 2,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 17031,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1630,
+        "date": 1589316226,
+        "rd": 346
+      },
+      "best": {
+        "rating": 1928,
+        "date": 1433018269,
+        "game": "https://www.chess.com/game/live/313188783"
+      },
+      "record": {
+        "win": 2,
+        "loss": 0,
+        "draw": 1
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2153,
+        "date": 1588712232,
+        "rd": 347
+      },
+      "best": {
+        "rating": 2003,
+        "date": 1588712232,
+        "game": "https://www.chess.com/game/live/4815873138"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1465,
+        "date": 1589311217,
+        "rd": 173
+      },
+      "best": {
+        "rating": 2000,
+        "date": 1411542000,
+        "game": "https://www.chess.com/game/live/4689115642"
+      },
+      "record": {
+        "win": 1,
+        "loss": 3,
+        "draw": 3
+      }
+    },
+    "fide": 2390,
+    "tactics": {
+      "highest": {
+        "rating": 2510,
+        "date": 1216853064
+      },
+      "lowest": {
+        "rating": 2510,
+        "date": 1216853064
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 53,
+        "score": 51
+      }
+    },
+    "username": "The_Evil_Ducklings"
+  },
+  {
+    "chess_blitz": {
+      "last": {
+        "rating": 1498,
+        "date": 1768309819,
+        "rd": 161
+      },
+      "best": {
+        "rating": 1718,
+        "date": 1694840523,
+        "game": "https://www.chess.com/game/live/88585919551"
+      },
+      "record": {
+        "win": 18,
+        "loss": 11,
+        "draw": 1
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 3825,
+        "date": 1769074037
+      },
+      "lowest": {
+        "rating": 430,
+        "date": 1769260170
+      }
+    },
+    "puzzle_rush": {},
+    "username": "SIlIIIIIIIIIIIIIUUUUUUUU"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2448,
+        "date": 1772658861,
+        "rd": 124
+      },
+      "best": {
+        "rating": 2448,
+        "date": 1772658860,
+        "game": "https://www.chess.com/game/daily/860692504"
+      },
+      "record": {
+        "win": 14,
+        "loss": 2,
+        "draw": 0,
+        "time_per_move": 102686,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1746,
+        "date": 1745861370,
+        "rd": 290
+      },
+      "best": {
+        "rating": 1746,
+        "date": 1745861370,
+        "game": "https://www.chess.com/game/daily/800585557"
+      },
+      "record": {
+        "win": 2,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 102686,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2049,
+        "date": 1774213042,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2049,
+        "date": 1774213042,
+        "game": "https://www.chess.com/game/live/131498431343"
+      },
+      "record": {
+        "win": 11,
+        "loss": 10,
+        "draw": 3
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2061,
+        "date": 1777851439,
+        "rd": 26
+      },
+      "best": {
+        "rating": 2272,
+        "date": 1750172033,
+        "game": "https://www.chess.com/game/live/132967158815"
+      },
+      "record": {
+        "win": 2552,
+        "loss": 2618,
+        "draw": 326
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2235,
+        "date": 1777279707,
+        "rd": 40
+      },
+      "best": {
+        "rating": 2259,
+        "date": 1775078055,
+        "game": "https://www.chess.com/game/live/165331740630"
+      },
+      "record": {
+        "win": 484,
+        "loss": 448,
+        "draw": 77
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2603,
+        "date": 1775288272
+      },
+      "lowest": {
+        "rating": 2445,
+        "date": 1767638795
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 63,
+        "score": 60
+      }
+    },
+    "username": "Fangminomino"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2394,
+        "date": 1777882219,
+        "rd": 75
+      },
+      "best": {
+        "rating": 2432,
+        "date": 1744443274,
+        "game": "https://www.chess.com/game/daily/402359935"
+      },
+      "record": {
+        "win": 349,
+        "loss": 31,
+        "draw": 106,
+        "time_per_move": 56739,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2316,
+        "date": 1776772336,
+        "rd": 108
+      },
+      "best": {
+        "rating": 2411,
+        "date": 1748138772,
+        "game": "https://www.chess.com/game/daily/663367393"
+      },
+      "record": {
+        "win": 107,
+        "loss": 6,
+        "draw": 20,
+        "time_per_move": 56739,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2395,
+        "date": 1766352388,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2401,
+        "date": 1692029073,
+        "game": "https://www.chess.com/game/live/86204309155"
+      },
+      "record": {
+        "win": 319,
+        "loss": 83,
+        "draw": 78
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1967,
+        "date": 1735485035,
+        "rd": 113
+      },
+      "best": {
+        "rating": 2279,
+        "date": 1665338994,
+        "game": "https://www.chess.com/game/live/43263023401"
+      },
+      "record": {
+        "win": 274,
+        "loss": 62,
+        "draw": 21
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2356,
+        "date": 1766349603,
+        "rd": 95
+      },
+      "best": {
+        "rating": 2476,
+        "date": 1690909106,
+        "game": "https://www.chess.com/game/live/88295987279"
+      },
+      "record": {
+        "win": 395,
+        "loss": 219,
+        "draw": 78
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1585838345
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1585838345
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 38,
+        "score": 36
+      }
+    },
+    "username": "RIPOL"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1796,
+        "date": 1774855877,
+        "rd": 347
+      },
+      "best": {
+        "rating": 1800,
+        "date": 1550585475,
+        "game": "https://www.chess.com/game/daily/924486531"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 1,
+        "time_per_move": 157894,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2876,
+        "date": 1777793278,
+        "rd": 50
+      },
+      "best": {
+        "rating": 2908,
+        "date": 1599805536,
+        "game": "https://www.chess.com/game/live/111648769353"
+      },
+      "record": {
+        "win": 109,
+        "loss": 6,
+        "draw": 14
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3190,
+        "date": 1777890091,
+        "rd": 19
+      },
+      "best": {
+        "rating": 3190,
+        "date": 1777721525,
+        "game": "https://www.chess.com/game/live/167908787424"
+      },
+      "record": {
+        "win": 2782,
+        "loss": 1671,
+        "draw": 252
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3120,
+        "date": 1777892630,
+        "rd": 26
+      },
+      "best": {
+        "rating": 3120,
+        "date": 1777441907,
+        "game": "https://www.chess.com/game/live/167148095032"
+      },
+      "record": {
+        "win": 2532,
+        "loss": 1496,
+        "draw": 393
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2381,
+        "date": 1771497184
+      },
+      "lowest": {
+        "rating": 2297,
+        "date": 1755599689
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 48,
+        "score": 45
+      }
+    },
+    "username": "SeanWinshand"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2844,
+        "date": 1754074239,
+        "rd": 42
+      },
+      "best": {
+        "rating": 2882,
+        "date": 1739906409,
+        "game": "https://www.chess.com/game/live/87508365357"
+      },
+      "record": {
+        "win": 98,
+        "loss": 53,
+        "draw": 85
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3301,
+        "date": 1770588161,
+        "rd": 42
+      },
+      "best": {
+        "rating": 3521,
+        "date": 1604363459,
+        "game": "https://www.chess.com/game/live/6016295800"
+      },
+      "record": {
+        "win": 12172,
+        "loss": 7771,
+        "draw": 1432
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3254,
+        "date": 1776686672,
+        "rd": 45
+      },
+      "best": {
+        "rating": 3366,
+        "date": 1758969248,
+        "game": "https://www.chess.com/game/live/146324006151"
+      },
+      "record": {
+        "win": 8206,
+        "loss": 4675,
+        "draw": 1846
+      }
+    },
+    "fide": 2785,
+    "tactics": {
+      "highest": {
+        "rating": 2288,
+        "date": 1515159662
+      },
+      "lowest": {
+        "rating": 2288,
+        "date": 1515159662
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 76,
+        "score": 73
+      }
+    },
+    "username": "Firouzja2003"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2686,
+        "date": 1777132588,
+        "rd": 45
+      },
+      "best": {
+        "rating": 2690,
+        "date": 1777052741,
+        "game": "https://www.chess.com/game/live/167718247662"
+      },
+      "record": {
+        "win": 22,
+        "loss": 11,
+        "draw": 6
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3119,
+        "date": 1777364438,
+        "rd": 38
+      },
+      "best": {
+        "rating": 3238,
+        "date": 1760198830,
+        "game": "https://www.chess.com/game/live/153306403231"
+      },
+      "record": {
+        "win": 1238,
+        "loss": 627,
+        "draw": 108
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3264,
+        "date": 1777794464,
+        "rd": 26
+      },
+      "best": {
+        "rating": 3365,
+        "date": 1776785065,
+        "game": "https://www.chess.com/game/live/164019589925"
+      },
+      "record": {
+        "win": 3137,
+        "loss": 1725,
+        "draw": 408
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2750,
+        "date": 1773298476
+      },
+      "lowest": {
+        "rating": 2558,
+        "date": 1757013953
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 60,
+        "score": 57
+      }
+    },
+    "username": "Sina-Movahed"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1179,
+        "date": 1706174928,
+        "rd": 187
+      },
+      "best": {
+        "rating": 1183,
+        "date": 1656234604,
+        "game": "https://www.chess.com/game/daily/401822197"
+      },
+      "record": {
+        "win": 4,
+        "loss": 1,
+        "draw": 1,
+        "time_per_move": 121111,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1421,
+        "date": 1777129526,
+        "rd": 140
+      },
+      "best": {
+        "rating": 1973,
+        "date": 1637991293,
+        "game": "https://www.chess.com/game/live/4478094221"
+      },
+      "record": {
+        "win": 45,
+        "loss": 27,
+        "draw": 8
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2902,
+        "date": 1776963430,
+        "rd": 23
+      },
+      "best": {
+        "rating": 2902,
+        "date": 1776963430,
+        "game": "https://www.chess.com/game/live/165058878972"
+      },
+      "record": {
+        "win": 2145,
+        "loss": 2463,
+        "draw": 355
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2821,
+        "date": 1777419663,
+        "rd": 44
+      },
+      "best": {
+        "rating": 2833,
+        "date": 1777396576,
+        "game": "https://www.chess.com/game/live/167809339816"
+      },
+      "record": {
+        "win": 1145,
+        "loss": 1118,
+        "draw": 196
+      }
+    },
+    "fide": 1904,
+    "tactics": {
+      "highest": {
+        "rating": 2621,
+        "date": 1775142330
+      },
+      "lowest": {
+        "rating": 1881,
+        "date": 1774275396
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 82,
+        "score": 79
+      }
+    },
+    "username": "tepcovua2007"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2146,
+        "date": 1777895662,
+        "rd": 114
+      },
+      "best": {
+        "rating": 2148,
+        "date": 1748797297,
+        "game": "https://www.chess.com/game/daily/750203077"
+      },
+      "record": {
+        "win": 70,
+        "loss": 4,
+        "draw": 8,
+        "time_per_move": 24354,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2326,
+        "date": 1772499137,
+        "rd": 96
+      },
+      "best": {
+        "rating": 2326,
+        "date": 1772499137,
+        "game": "https://www.chess.com/game/daily/895111065"
+      },
+      "record": {
+        "win": 369,
+        "loss": 11,
+        "draw": 18,
+        "time_per_move": 24354,
+        "timeout_percent": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1390,
+        "date": 1680250337,
+        "rd": 85
+      },
+      "best": {
+        "rating": 1707,
+        "date": 1680190982,
+        "game": "https://www.chess.com/game/live/73930277523"
+      },
+      "record": {
+        "win": 5,
+        "loss": 11,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1645,
+        "date": 1777897589,
+        "rd": 22
+      },
+      "best": {
+        "rating": 1854,
+        "date": 1654859632,
+        "game": "https://www.chess.com/game/live/48532750715"
+      },
+      "record": {
+        "win": 1799,
+        "loss": 1734,
+        "draw": 130
+      }
+    },
+    "fide": 1850,
+    "tactics": {
+      "highest": {
+        "rating": 2060,
+        "date": 1755687467
+      },
+      "lowest": {
+        "rating": 1850,
+        "date": 1756211844
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 54,
+        "score": 51
+      }
+    },
+    "username": "oliv9136"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2591,
+        "date": 1773861529,
+        "rd": 44
+      },
+      "best": {
+        "rating": 2784,
+        "date": 1658759916,
+        "game": "https://www.chess.com/game/live/72203561377"
+      },
+      "record": {
+        "win": 90,
+        "loss": 64,
+        "draw": 25
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3182,
+        "date": 1776340783,
+        "rd": 32
+      },
+      "best": {
+        "rating": 3234,
+        "date": 1775927570,
+        "game": "https://www.chess.com/game/live/25482605971"
+      },
+      "record": {
+        "win": 7766,
+        "loss": 6758,
+        "draw": 720
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3170,
+        "date": 1777566087,
+        "rd": 30
+      },
+      "best": {
+        "rating": 3265,
+        "date": 1751991632,
+        "game": "https://www.chess.com/game/live/163415825797"
+      },
+      "record": {
+        "win": 5719,
+        "loss": 3657,
+        "draw": 837
+      }
+    },
+    "fide": 2611,
+    "tactics": {
+      "highest": {
+        "rating": 2727,
+        "date": 1760068085
+      },
+      "lowest": {
+        "rating": 2537,
+        "date": 1767948158
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 76,
+        "score": 73
+      },
+      "daily": {
+        "total_attempts": 60,
+        "score": 57
+      }
+    },
+    "username": "vi_pranav"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1930,
+        "date": 1704274099,
+        "rd": 125
+      },
+      "best": {
+        "rating": 1930,
+        "date": 1562019289,
+        "game": "https://www.chess.com/game/daily/209805608"
+      },
+      "record": {
+        "win": 27,
+        "loss": 22,
+        "draw": 1,
+        "time_per_move": 42285,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2835,
+        "date": 1777640224,
+        "rd": 36
+      },
+      "best": {
+        "rating": 2824,
+        "date": 1771874554,
+        "game": "https://www.chess.com/game/live/164599642436"
+      },
+      "record": {
+        "win": 121,
+        "loss": 49,
+        "draw": 28
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2971,
+        "date": 1739546046,
+        "rd": 49
+      },
+      "best": {
+        "rating": 3022,
+        "date": 1722082272,
+        "game": "https://www.chess.com/game/live/3551342825"
+      },
+      "record": {
+        "win": 1237,
+        "loss": 928,
+        "draw": 170
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3005,
+        "date": 1777155521,
+        "rd": 33
+      },
+      "best": {
+        "rating": 3048,
+        "date": 1775236648,
+        "game": "https://www.chess.com/game/live/115141693139"
+      },
+      "record": {
+        "win": 6565,
+        "loss": 4966,
+        "draw": 982
+      }
+    },
+    "fide": 2582,
+    "tactics": {
+      "highest": {
+        "rating": 2726,
+        "date": 1375617889
+      },
+      "lowest": {
+        "rating": 2726,
+        "date": 1375617889
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 56,
+        "score": 53
+      }
+    },
+    "username": "1stSecond"
+  },
+  {
+    "chess_bullet": {
+      "last": {
+        "rating": 2757,
+        "date": 1580498503,
+        "rd": 73
+      },
+      "best": {
+        "rating": 2639,
+        "date": 1580497186,
+        "game": "https://www.chess.com/game/live/4453561586"
+      },
+      "record": {
+        "win": 31,
+        "loss": 17,
+        "draw": 3
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2908,
+        "date": 1605653338,
+        "rd": 70
+      },
+      "best": {
+        "rating": 3011,
+        "date": 1586552393,
+        "game": "https://www.chess.com/game/live/4462108821"
+      },
+      "record": {
+        "win": 350,
+        "loss": 204,
+        "draw": 65
+      }
+    },
+    "fide": 2551,
+    "tactics": {
+      "highest": {
+        "rating": 2850,
+        "date": 1772465539
+      },
+      "lowest": {
+        "rating": 2507,
+        "date": 1773048931
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 103,
+        "score": 101
+      }
+    },
+    "username": "Casper_Schoppen"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2459,
+        "date": 1777395673,
+        "rd": 207
+      },
+      "best": {
+        "rating": 2460,
+        "date": 1666627983,
+        "game": "https://www.chess.com/game/daily/327458098"
+      },
+      "record": {
+        "win": 195,
+        "loss": 37,
+        "draw": 18,
+        "time_per_move": 99688,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1775,
+        "date": 1407617268,
+        "rd": 142
+      },
+      "best": {
+        "rating": 1852,
+        "date": 1403889964,
+        "game": "https://www.chess.com/game/daily/75148926"
+      },
+      "record": {
+        "win": 10,
+        "loss": 3,
+        "draw": 1,
+        "time_per_move": 99688,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2000,
+        "date": 1746627004,
+        "rd": 72
+      },
+      "best": {
+        "rating": 2012,
+        "date": 1651649217,
+        "game": "https://www.chess.com/game/live/44007907601"
+      },
+      "record": {
+        "win": 249,
+        "loss": 198,
+        "draw": 46
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1553,
+        "date": 1766164760,
+        "rd": 44
+      },
+      "best": {
+        "rating": 1656,
+        "date": 1737220375,
+        "game": "https://www.chess.com/game/live/115149532423"
+      },
+      "record": {
+        "win": 1561,
+        "loss": 1441,
+        "draw": 118
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1924,
+        "date": 1766604042,
+        "rd": 41
+      },
+      "best": {
+        "rating": 2016,
+        "date": 1753607291,
+        "game": "https://www.chess.com/game/live/140652637508"
+      },
+      "record": {
+        "win": 2190,
+        "loss": 1902,
+        "draw": 294
+      }
+    },
+    "fide": 1889,
+    "tactics": {
+      "highest": {
+        "rating": 2200,
+        "date": 1760880899
+      },
+      "lowest": {
+        "rating": 2061,
+        "date": 1765702637
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 50,
+        "score": 47
+      }
+    },
+    "username": "tax77"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1606,
+        "date": 1739965094,
+        "rd": 207
+      },
+      "best": {
+        "rating": 1894,
+        "date": 1323958964,
+        "game": "https://www.chess.com/game/daily/100166308"
+      },
+      "record": {
+        "win": 168,
+        "loss": 182,
+        "draw": 14,
+        "time_per_move": 34512,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1521,
+        "date": 1417524431,
+        "rd": 277
+      },
+      "best": {
+        "rating": 1521,
+        "date": 1417524431,
+        "game": "https://www.chess.com/game/daily/48348629"
+      },
+      "record": {
+        "win": 3,
+        "loss": 2,
+        "draw": 0,
+        "time_per_move": 34512,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2643,
+        "date": 1739813146,
+        "rd": 48
+      },
+      "best": {
+        "rating": 2700,
+        "date": 1689090644,
+        "game": "https://www.chess.com/game/live/109098748341"
+      },
+      "record": {
+        "win": 60,
+        "loss": 63,
+        "draw": 42
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2941,
+        "date": 1764792779,
+        "rd": 50
+      },
+      "best": {
+        "rating": 3140,
+        "date": 1605218945,
+        "game": "https://www.chess.com/game/live/5734148455"
+      },
+      "record": {
+        "win": 3995,
+        "loss": 3273,
+        "draw": 377
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3113,
+        "date": 1777386191,
+        "rd": 39
+      },
+      "best": {
+        "rating": 3190,
+        "date": 1763378813,
+        "game": "https://www.chess.com/game/live/145894772482"
+      },
+      "record": {
+        "win": 6701,
+        "loss": 5127,
+        "draw": 1262
+      }
+    },
+    "fide": 2682,
+    "tactics": {
+      "highest": {
+        "rating": 2705,
+        "date": 1304853620
+      },
+      "lowest": {
+        "rating": 2705,
+        "date": 1304853620
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 60,
+        "score": 57
+      }
+    },
+    "username": "joppie2"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1820,
+        "date": 1751789383,
+        "rd": 169
+      },
+      "best": {
+        "rating": 1820,
+        "date": 1751789383,
+        "game": "https://www.chess.com/game/daily/825255028"
+      },
+      "record": {
+        "win": 5,
+        "loss": 0,
+        "draw": 2,
+        "time_per_move": 38791,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1642,
+        "date": 1693324378,
+        "rd": 319
+      },
+      "best": {
+        "rating": 1642,
+        "date": 1693324378,
+        "game": "https://www.chess.com/game/daily/498661103"
+      },
+      "record": {
+        "win": 3,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 38791,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2518,
+        "date": 1705228406,
+        "rd": 84
+      },
+      "best": {
+        "rating": 2536,
+        "date": 1693244426,
+        "game": "https://www.chess.com/game/live/86978423829"
+      },
+      "record": {
+        "win": 65,
+        "loss": 21,
+        "draw": 9
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3414,
+        "date": 1777109607,
+        "rd": 37
+      },
+      "best": {
+        "rating": 3414,
+        "date": 1777109607,
+        "game": "https://www.chess.com/game/live/166253575760"
+      },
+      "record": {
+        "win": 4739,
+        "loss": 2070,
+        "draw": 467
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3302,
+        "date": 1777235182,
+        "rd": 34
+      },
+      "best": {
+        "rating": 3323,
+        "date": 1774703598,
+        "game": "https://www.chess.com/game/live/143320169752"
+      },
+      "record": {
+        "win": 3080,
+        "loss": 2392,
+        "draw": 615
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2705,
+        "date": 1761058994
+      },
+      "lowest": {
+        "rating": 2705,
+        "date": 1761058994
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 79,
+        "score": 76
+      }
+    },
+    "username": "gurelediz"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2650,
+        "date": 1774466369,
+        "rd": 41
+      },
+      "best": {
+        "rating": 2714,
+        "date": 1652032755,
+        "game": "https://www.chess.com/game/live/42654054405"
+      },
+      "record": {
+        "win": 126,
+        "loss": 104,
+        "draw": 91
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3333,
+        "date": 1776907155,
+        "rd": 18
+      },
+      "best": {
+        "rating": 3333,
+        "date": 1776907155,
+        "game": "https://www.chess.com/game/live/167504634054"
+      },
+      "record": {
+        "win": 5095,
+        "loss": 4550,
+        "draw": 694
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3138,
+        "date": 1777419940,
+        "rd": 29
+      },
+      "best": {
+        "rating": 3292,
+        "date": 1775952684,
+        "game": "https://www.chess.com/game/live/145717769793"
+      },
+      "record": {
+        "win": 5244,
+        "loss": 3787,
+        "draw": 1073
+      }
+    },
+    "fide": 2728,
+    "tactics": {
+      "highest": {
+        "rating": 1905,
+        "date": 1766081186
+      },
+      "lowest": {
+        "rating": 1639,
+        "date": 1777273102
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 96,
+        "score": 93
+      }
+    },
+    "username": "Parhamov"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2600,
+        "date": 1762681752,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2765,
+        "date": 1631209223,
+        "game": "https://www.chess.com/game/live/25462817765"
+      },
+      "record": {
+        "win": 36,
+        "loss": 9,
+        "draw": 5
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2867,
+        "date": 1761415646,
+        "rd": 49
+      },
+      "best": {
+        "rating": 3111,
+        "date": 1694282089,
+        "game": "https://www.chess.com/game/live/91351695061"
+      },
+      "record": {
+        "win": 1313,
+        "loss": 958,
+        "draw": 188
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3054,
+        "date": 1777724748,
+        "rd": 49
+      },
+      "best": {
+        "rating": 3114,
+        "date": 1733978803,
+        "game": "https://www.chess.com/game/live/113071178611"
+      },
+      "record": {
+        "win": 1638,
+        "loss": 1000,
+        "draw": 379
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2790,
+        "date": 1771811138
+      },
+      "lowest": {
+        "rating": 2612,
+        "date": 1760045505
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 65,
+        "score": 62
+      }
+    },
+    "username": "rednova1729"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1687,
+        "date": 1777901166,
+        "rd": 35
+      },
+      "best": {
+        "rating": 1865,
+        "date": 1765415730,
+        "game": "https://www.chess.com/game/daily/891768515"
+      },
+      "record": {
+        "win": 1836,
+        "loss": 1802,
+        "draw": 477,
+        "time_per_move": 3831,
+        "timeout_percent": 16
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1493,
+        "date": 1759984054,
+        "rd": 91
+      },
+      "best": {
+        "rating": 1493,
+        "date": 1759984054,
+        "game": "https://www.chess.com/game/live/144073743484"
+      },
+      "record": {
+        "win": 12,
+        "loss": 4,
+        "draw": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1778,
+        "date": 1760355961,
+        "rd": 29
+      },
+      "best": {
+        "rating": 1953,
+        "date": 1493906942,
+        "game": "https://www.chess.com/game/live/2112649471"
+      },
+      "record": {
+        "win": 13456,
+        "loss": 13474,
+        "draw": 254
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1632,
+        "date": 1761410228,
+        "rd": 35
+      },
+      "best": {
+        "rating": 1732,
+        "date": 1758078895,
+        "game": "https://www.chess.com/game/live/1972332487"
+      },
+      "record": {
+        "win": 220,
+        "loss": 195,
+        "draw": 14
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 1790,
+        "date": 1760678154
+      },
+      "lowest": {
+        "rating": 1466,
+        "date": 1758879710
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 35,
+        "score": 32
+      }
+    },
+    "username": "Redmummy"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 1433,
+        "date": 1777891455,
+        "rd": 143
+      },
+      "best": {
+        "rating": 1433,
+        "date": 1777891455,
+        "game": "https://www.chess.com/game/live/168216134506"
+      },
+      "record": {
+        "win": 5,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2567,
+        "date": 1777864875,
+        "rd": 21
+      },
+      "best": {
+        "rating": 2567,
+        "date": 1777864875,
+        "game": "https://www.chess.com/game/live/168203697694"
+      },
+      "record": {
+        "win": 553,
+        "loss": 371,
+        "draw": 46
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2501,
+        "date": 1777890884,
+        "rd": 47
+      },
+      "best": {
+        "rating": 2506,
+        "date": 1777880376,
+        "game": "https://www.chess.com/game/live/168215841214"
+      },
+      "record": {
+        "win": 2,
+        "loss": 1,
+        "draw": 2
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 3865,
+        "date": 1777717721
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1775478653
+      }
+    },
+    "puzzle_rush": {},
+    "username": "Heine-Borel-Lebsgue"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1497,
+        "date": 1775766774,
+        "rd": 291
+      },
+      "best": {
+        "rating": 1600,
+        "date": 1741621984,
+        "game": "https://www.chess.com/game/daily/937020275"
+      },
+      "record": {
+        "win": 2,
+        "loss": 0,
+        "draw": 1,
+        "time_per_move": 50946,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2309,
+        "date": 1750486038,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2309,
+        "date": 1750486038,
+        "game": "https://www.chess.com/game/live/139831459630"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2537,
+        "date": 1776739076,
+        "rd": 32
+      },
+      "best": {
+        "rating": 2602,
+        "date": 1747762552,
+        "game": "https://www.chess.com/game/live/164807523022"
+      },
+      "record": {
+        "win": 186,
+        "loss": 167,
+        "draw": 24
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2576,
+        "date": 1773940896,
+        "rd": 43
+      },
+      "best": {
+        "rating": 2602,
+        "date": 1761065546,
+        "game": "https://www.chess.com/game/live/144485974747"
+      },
+      "record": {
+        "win": 157,
+        "loss": 181,
+        "draw": 31
+      }
+    },
+    "fide": 2301,
+    "tactics": {
+      "highest": {
+        "rating": 2650,
+        "date": 1776026183
+      },
+      "lowest": {
+        "rating": 2497,
+        "date": 1759575847
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 82,
+        "score": 79
+      }
+    },
+    "username": "McQueen444"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2071,
+        "date": 1777808366,
+        "rd": 150
+      },
+      "best": {
+        "rating": 2131,
+        "date": 1646916005,
+        "game": "https://www.chess.com/game/daily/379465283"
+      },
+      "record": {
+        "win": 594,
+        "loss": 122,
+        "draw": 113,
+        "time_per_move": 21020,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2491,
+        "date": 1770307218,
+        "rd": 148
+      },
+      "best": {
+        "rating": 2782,
+        "date": 1611086964,
+        "game": "https://www.chess.com/game/daily/365970087"
+      },
+      "record": {
+        "win": 280,
+        "loss": 19,
+        "draw": 28,
+        "time_per_move": 21020,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2046,
+        "date": 1690828271,
+        "rd": 106
+      },
+      "best": {
+        "rating": 2146,
+        "date": 1670018616,
+        "game": "https://www.chess.com/game/live/29277020677"
+      },
+      "record": {
+        "win": 81,
+        "loss": 21,
+        "draw": 4
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1131,
+        "date": 1614367073,
+        "rd": 285
+      },
+      "record": {
+        "win": 0,
+        "loss": 2,
+        "draw": 0
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 1780,
+        "date": 1592127246
+      },
+      "lowest": {
+        "rating": 1780,
+        "date": 1592127246
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 22,
+        "score": 19
+      }
+    },
+    "username": "SchubertsShenanigans"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 238,
+        "date": 1711214947,
+        "rd": 71
+      },
+      "best": {
+        "rating": 315,
+        "date": 1705864308,
+        "game": "https://www.chess.com/game/live/99476505079"
+      },
+      "record": {
+        "win": 18,
+        "loss": 34,
+        "draw": 4
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 153,
+        "date": 1708360953,
+        "rd": 81
+      },
+      "record": {
+        "win": 11,
+        "loss": 13,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 100,
+        "date": 1704724678,
+        "rd": 246
+      },
+      "record": {
+        "win": 0,
+        "loss": 1,
+        "draw": 0
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1775530108
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1775530108
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 10,
+        "score": 7
+      }
+    },
+    "username": "DHEERAJE"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 927,
+        "date": 1689446288,
+        "rd": 251
+      },
+      "record": {
+        "win": 0,
+        "loss": 2,
+        "draw": 3,
+        "time_per_move": 315387,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 767,
+        "date": 1562467203,
+        "rd": 326
+      },
+      "record": {
+        "win": 0,
+        "loss": 1,
+        "draw": 0,
+        "time_per_move": 315387,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2711,
+        "date": 1753560106,
+        "rd": 45
+      },
+      "best": {
+        "rating": 2735,
+        "date": 1680537664,
+        "game": "https://www.chess.com/game/live/141988250651"
+      },
+      "record": {
+        "win": 84,
+        "loss": 38,
+        "draw": 44
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3263,
+        "date": 1776930912,
+        "rd": 43
+      },
+      "best": {
+        "rating": 3263,
+        "date": 1776930912,
+        "game": "https://www.chess.com/game/live/109888885635"
+      },
+      "record": {
+        "win": 3229,
+        "loss": 2726,
+        "draw": 410
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3266,
+        "date": 1777473991,
+        "rd": 44
+      },
+      "best": {
+        "rating": 3310,
+        "date": 1777471159,
+        "game": "https://www.chess.com/game/live/142088440441"
+      },
+      "record": {
+        "win": 1387,
+        "loss": 952,
+        "draw": 247
+      }
+    },
+    "fide": 2608,
+    "tactics": {
+      "highest": {
+        "rating": 2828,
+        "date": 1766825259
+      },
+      "lowest": {
+        "rating": 2764,
+        "date": 1768392113
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 80,
+        "score": 77
+      }
+    },
+    "username": "rpragchess"
+  },
+  {
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1639280168
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1639280168
+      }
+    },
+    "puzzle_rush": {},
+    "username": "garedener"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1425,
+        "date": 1772152706,
+        "rd": 218
+      },
+      "record": {
+        "win": 0,
+        "loss": 2,
+        "draw": 0,
+        "time_per_move": 165548,
+        "timeout_percent": 100
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3309,
+        "date": 1774556196,
+        "rd": 36
+      },
+      "best": {
+        "rating": 3342,
+        "date": 1772218203,
+        "game": "https://www.chess.com/game/live/164650949158"
+      },
+      "record": {
+        "win": 2501,
+        "loss": 1119,
+        "draw": 64
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2658,
+        "date": 1773329460,
+        "rd": 39
+      },
+      "best": {
+        "rating": 2676,
+        "date": 1770563369,
+        "game": "https://www.chess.com/game/live/164408822478"
+      },
+      "record": {
+        "win": 93,
+        "loss": 100,
+        "draw": 24
+      }
+    },
+    "fide": 2029,
+    "tactics": {
+      "highest": {
+        "rating": 2287,
+        "date": 1763294126
+      },
+      "lowest": {
+        "rating": 781,
+        "date": 1761398960
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 51,
+        "score": 48
+      }
+    },
+    "username": "Qopy01"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2174,
+        "date": 1770532690,
+        "rd": 179
+      },
+      "best": {
+        "rating": 2191,
+        "date": 1704935228,
+        "game": "https://www.chess.com/game/daily/248121530"
+      },
+      "record": {
+        "win": 188,
+        "loss": 1,
+        "draw": 4,
+        "time_per_move": 2956,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1707,
+        "date": 1770024598,
+        "rd": 143
+      },
+      "best": {
+        "rating": 1707,
+        "date": 1770024598,
+        "game": "https://www.chess.com/game/daily/437653615"
+      },
+      "record": {
+        "win": 117,
+        "loss": 4,
+        "draw": 0,
+        "time_per_move": 2956,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2062,
+        "date": 1772867075,
+        "rd": 46
+      },
+      "best": {
+        "rating": 2083,
+        "date": 1678650431,
+        "game": "https://www.chess.com/game/live/133342147957"
+      },
+      "record": {
+        "win": 1825,
+        "loss": 419,
+        "draw": 109
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1636,
+        "date": 1758247802,
+        "rd": 70
+      },
+      "best": {
+        "rating": 1659,
+        "date": 1701208797,
+        "game": "https://www.chess.com/game/live/94948136031"
+      },
+      "record": {
+        "win": 32,
+        "loss": 23,
+        "draw": 4
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1853,
+        "date": 1772840325,
+        "rd": 35
+      },
+      "best": {
+        "rating": 2076,
+        "date": 1665109203,
+        "game": "https://www.chess.com/game/live/82414889805"
+      },
+      "record": {
+        "win": 2310,
+        "loss": 1474,
+        "draw": 154
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2312,
+        "date": 1774955282
+      },
+      "lowest": {
+        "rating": 2217,
+        "date": 1774954538
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 65,
+        "score": 62
+      }
+    },
+    "username": "Righty1486"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1998,
+        "date": 1752204716,
+        "rd": 160
+      },
+      "best": {
+        "rating": 1998,
+        "date": 1705559005,
+        "game": "https://www.chess.com/game/daily/605191471"
+      },
+      "record": {
+        "win": 9,
+        "loss": 7,
+        "draw": 0,
+        "time_per_move": 49113,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2407,
+        "date": 1704416472,
+        "rd": 83
+      },
+      "best": {
+        "rating": 2479,
+        "date": 1608402145,
+        "game": "https://www.chess.com/game/live/98154057237"
+      },
+      "record": {
+        "win": 22,
+        "loss": 12,
+        "draw": 7
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3154,
+        "date": 1769727093,
+        "rd": 49
+      },
+      "best": {
+        "rating": 3176,
+        "date": 1766545879,
+        "game": "https://www.chess.com/game/live/146009333558"
+      },
+      "record": {
+        "win": 1799,
+        "loss": 1360,
+        "draw": 209
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3101,
+        "date": 1773117407,
+        "rd": 29
+      },
+      "best": {
+        "rating": 3101,
+        "date": 1773117407,
+        "game": "https://www.chess.com/game/live/145972197086"
+      },
+      "record": {
+        "win": 5599,
+        "loss": 5017,
+        "draw": 1105
+      }
+    },
+    "fide": 2435,
+    "tactics": {
+      "highest": {
+        "rating": 2520,
+        "date": 1304607022
+      },
+      "lowest": {
+        "rating": 2520,
+        "date": 1304607022
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 59,
+        "score": 56
+      }
+    },
+    "username": "littleplotkin"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1689,
+        "date": 1766414575,
+        "rd": 144
+      },
+      "best": {
+        "rating": 1689,
+        "date": 1637127885,
+        "game": "https://www.chess.com/game/daily/342907663"
+      },
+      "record": {
+        "win": 16,
+        "loss": 1,
+        "draw": 0,
+        "time_per_move": 49599,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2511,
+        "date": 1766414348,
+        "rd": 53
+      },
+      "best": {
+        "rating": 2408,
+        "date": 1644472774,
+        "game": "https://www.chess.com/game/live/37766968721"
+      },
+      "record": {
+        "win": 72,
+        "loss": 9,
+        "draw": 2
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2990,
+        "date": 1766412493,
+        "rd": 32
+      },
+      "best": {
+        "rating": 3078,
+        "date": 1764490874,
+        "game": "https://www.chess.com/game/live/112935579945"
+      },
+      "record": {
+        "win": 620,
+        "loss": 267,
+        "draw": 56
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3045,
+        "date": 1764489273,
+        "rd": 48
+      },
+      "best": {
+        "rating": 3045,
+        "date": 1764489273,
+        "game": "https://www.chess.com/game/live/96086640435"
+      },
+      "record": {
+        "win": 315,
+        "loss": 126,
+        "draw": 33
+      }
+    },
+    "fide": 2511,
+    "tactics": {
+      "highest": {
+        "rating": 2760,
+        "date": 1766833260
+      },
+      "lowest": {
+        "rating": 2394,
+        "date": 1770366201
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 71,
+        "score": 68
+      }
+    },
+    "username": "ricky8632200"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 916,
+        "date": 1719988586,
+        "rd": 66
+      },
+      "best": {
+        "rating": 979,
+        "date": 1658715708,
+        "game": "https://www.chess.com/game/live/111818560951"
+      },
+      "record": {
+        "win": 15,
+        "loss": 16,
+        "draw": 1
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 782,
+        "date": 1715327511,
+        "rd": 246
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 441,
+        "date": 1747591454,
+        "rd": 67
+      },
+      "best": {
+        "rating": 893,
+        "date": 1715052510,
+        "game": "https://www.chess.com/game/live/108791356555"
+      },
+      "record": {
+        "win": 36,
+        "loss": 48,
+        "draw": 2
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1775032642
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1775032642
+      }
+    },
+    "puzzle_rush": {},
+    "username": "RoyQq"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2469,
+        "date": 1777834054,
+        "rd": 115
+      },
+      "best": {
+        "rating": 2507,
+        "date": 1733194342,
+        "game": "https://www.chess.com/game/daily/403086471"
+      },
+      "record": {
+        "win": 149,
+        "loss": 27,
+        "draw": 39,
+        "time_per_move": 113187,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 818,
+        "date": 1777396488,
+        "rd": 200
+      },
+      "best": {
+        "rating": 818,
+        "date": 1776706113,
+        "game": "https://www.chess.com/game/daily/958307937"
+      },
+      "record": {
+        "win": 8,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 113187,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2000,
+        "date": 1748633648,
+        "rd": 48
+      },
+      "best": {
+        "rating": 2010,
+        "date": 1704397030,
+        "game": "https://www.chess.com/game/live/98134266123"
+      },
+      "record": {
+        "win": 16,
+        "loss": 3,
+        "draw": 1
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1506,
+        "date": 1704403945,
+        "rd": 134
+      },
+      "best": {
+        "rating": 1586,
+        "date": 1704402051,
+        "game": "https://www.chess.com/game/live/3715128918"
+      },
+      "record": {
+        "win": 11,
+        "loss": 2,
+        "draw": 1
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2545,
+        "date": 1777602221
+      },
+      "lowest": {
+        "rating": 2375,
+        "date": 1761327322
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 63,
+        "score": 60
+      }
+    },
+    "username": "Castlecard"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2858,
+        "date": 1777222923,
+        "rd": 43
+      },
+      "best": {
+        "rating": 2997,
+        "date": 1598121334,
+        "game": "https://www.chess.com/game/live/167770390640"
+      },
+      "record": {
+        "win": 88,
+        "loss": 43,
+        "draw": 64
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3148,
+        "date": 1769371344,
+        "rd": 44
+      },
+      "best": {
+        "rating": 3248,
+        "date": 1605267081,
+        "game": "https://www.chess.com/game/live/4269572840"
+      },
+      "record": {
+        "win": 3743,
+        "loss": 2528,
+        "draw": 394
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3336,
+        "date": 1777584129,
+        "rd": 35
+      },
+      "best": {
+        "rating": 3336,
+        "date": 1777584118,
+        "game": "https://www.chess.com/game/live/162036422211"
+      },
+      "record": {
+        "win": 3492,
+        "loss": 1509,
+        "draw": 633
+      }
+    },
+    "fide": 2731,
+    "tactics": {
+      "highest": {
+        "rating": 2826,
+        "date": 1530287021
+      },
+      "lowest": {
+        "rating": 2826,
+        "date": 1530287021
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 56,
+        "score": 54
+      }
+    },
+    "username": "Polish_fighter3000"
+  },
+  {
+    "chess_blitz": {
+      "last": {
+        "rating": 2091,
+        "date": 1777775634,
+        "rd": 56
+      },
+      "best": {
+        "rating": 2203,
+        "date": 1622509776,
+        "game": "https://www.chess.com/game/live/147412747610"
+      },
+      "record": {
+        "win": 3181,
+        "loss": 2780,
+        "draw": 201
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2268,
+        "date": 1765726307
+      },
+      "lowest": {
+        "rating": 2063,
+        "date": 1755630410
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 63,
+        "score": 60
+      }
+    },
+    "username": "globaloney"
+  },
+  {
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1703700355
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1703700355
+      }
+    },
+    "puzzle_rush": {},
+    "username": "johnborth1"
+  },
+  {
+    "chess_blitz": {
+      "last": {
+        "rating": 1350,
+        "date": 1473628523,
+        "rd": 290
+      },
+      "best": {
+        "rating": 1350,
+        "date": 1473628523,
+        "game": "https://www.chess.com/game/live/1725703069"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 1816,
+        "date": 1472308805
+      },
+      "lowest": {
+        "rating": 1816,
+        "date": 1472308805
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 37,
+        "score": 35
+      }
+    },
+    "username": "will643"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 785,
+        "date": 1773695985,
+        "rd": 188
+      },
+      "best": {
+        "rating": 1094,
+        "date": 1687462223,
+        "game": "https://www.chess.com/game/live/81200601815"
+      },
+      "record": {
+        "win": 3,
+        "loss": 5,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 588,
+        "date": 1767205109,
+        "rd": 204
+      },
+      "record": {
+        "win": 0,
+        "loss": 2,
+        "draw": 0
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2052,
+        "date": 1770592909
+      },
+      "lowest": {
+        "rating": 1793,
+        "date": 1765394437
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 57,
+        "score": 54
+      }
+    },
+    "username": "philosopher_of_chess"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2823,
+        "date": 1777887399,
+        "rd": 33
+      },
+      "best": {
+        "rating": 2832,
+        "date": 1777884850,
+        "game": "https://www.chess.com/game/live/167815729442"
+      },
+      "record": {
+        "win": 386,
+        "loss": 31,
+        "draw": 15
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2563,
+        "date": 1776963354,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2708,
+        "date": 1484258976,
+        "game": "https://www.chess.com/game/live/554284755"
+      },
+      "record": {
+        "win": 312,
+        "loss": 119,
+        "draw": 27
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2912,
+        "date": 1777887805,
+        "rd": 46
+      },
+      "best": {
+        "rating": 2970,
+        "date": 1774255234,
+        "game": "https://www.chess.com/game/live/164773143656"
+      },
+      "record": {
+        "win": 846,
+        "loss": 691,
+        "draw": 149
+      }
+    },
+    "fide": 2705,
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1329063975
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1329063975
+      }
+    },
+    "puzzle_rush": {},
+    "username": "CaptainJames"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2200,
+        "date": 1775176298,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2200,
+        "date": 1759776174,
+        "game": "https://www.chess.com/game/live/166786683958"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3002,
+        "date": 1777058425,
+        "rd": 40
+      },
+      "best": {
+        "rating": 3002,
+        "date": 1767757974,
+        "game": "https://www.chess.com/game/live/145968209830"
+      },
+      "record": {
+        "win": 230,
+        "loss": 131,
+        "draw": 27
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2779,
+        "date": 1777827435,
+        "rd": 38
+      },
+      "best": {
+        "rating": 2779,
+        "date": 1777827435,
+        "game": "https://www.chess.com/game/live/168153660556"
+      },
+      "record": {
+        "win": 53,
+        "loss": 10,
+        "draw": 7
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 497,
+        "date": 1768953743
+      },
+      "lowest": {
+        "rating": 497,
+        "date": 1768953743
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 48,
+        "score": 45
+      }
+    },
+    "username": "TheDuck"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1799,
+        "date": 1777858963,
+        "rd": 78
+      },
+      "best": {
+        "rating": 1928,
+        "date": 1534677609,
+        "game": "https://www.chess.com/game/daily/381338987"
+      },
+      "record": {
+        "win": 2128,
+        "loss": 993,
+        "draw": 480,
+        "time_per_move": 23419,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 135,
+        "withdraw": 3,
+        "count": 3,
+        "highest_finish": 1
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1518,
+        "date": 1764259394,
+        "rd": 97
+      },
+      "best": {
+        "rating": 1675,
+        "date": 1756762147,
+        "game": "https://www.chess.com/game/daily/759996401"
+      },
+      "record": {
+        "win": 29,
+        "loss": 6,
+        "draw": 4,
+        "time_per_move": 23419,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 135,
+        "withdraw": 3,
+        "count": 3,
+        "highest_finish": 1
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1590,
+        "date": 1777235301,
+        "rd": 94
+      },
+      "best": {
+        "rating": 1638,
+        "date": 1747356574,
+        "game": "https://www.chess.com/game/live/131048474371"
+      },
+      "record": {
+        "win": 191,
+        "loss": 153,
+        "draw": 76
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1304,
+        "date": 1758383352,
+        "rd": 66
+      },
+      "best": {
+        "rating": 1342,
+        "date": 1750346040,
+        "game": "https://www.chess.com/game/live/121291829109"
+      },
+      "record": {
+        "win": 257,
+        "loss": 202,
+        "draw": 16
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1484,
+        "date": 1726263055,
+        "rd": 122
+      },
+      "best": {
+        "rating": 1528,
+        "date": 1530579462,
+        "game": "https://www.chess.com/game/live/120000030587"
+      },
+      "record": {
+        "win": 50,
+        "loss": 24,
+        "draw": 3
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2176,
+        "date": 1770153739
+      },
+      "lowest": {
+        "rating": 1908,
+        "date": 1763071703
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 51,
+        "score": 48
+      },
+      "daily": {
+        "total_attempts": 30,
+        "score": 27
+      }
+    },
+    "username": "Jmb27"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1539,
+        "date": 1698184211,
+        "rd": 109
+      },
+      "best": {
+        "rating": 1830,
+        "date": 1453685522,
+        "game": "https://www.chess.com/game/daily/89334860"
+      },
+      "record": {
+        "win": 655,
+        "loss": 527,
+        "draw": 51,
+        "time_per_move": 25665,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1523,
+        "date": 1483649104,
+        "rd": 153
+      },
+      "best": {
+        "rating": 1589,
+        "date": 1459523851,
+        "game": "https://www.chess.com/game/daily/75879482"
+      },
+      "record": {
+        "win": 47,
+        "loss": 43,
+        "draw": 4,
+        "time_per_move": 25665,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2125,
+        "date": 1777694169,
+        "rd": 106
+      },
+      "best": {
+        "rating": 2541,
+        "date": 1606320050,
+        "game": "https://www.chess.com/game/live/10685208481"
+      },
+      "record": {
+        "win": 512,
+        "loss": 191,
+        "draw": 50
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3001,
+        "date": 1765866215,
+        "rd": 32
+      },
+      "best": {
+        "rating": 3001,
+        "date": 1679280496,
+        "game": "https://www.chess.com/game/live/34977648479"
+      },
+      "record": {
+        "win": 9565,
+        "loss": 7151,
+        "draw": 1082
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2905,
+        "date": 1755932634,
+        "rd": 24
+      },
+      "best": {
+        "rating": 2923,
+        "date": 1754748266,
+        "game": "https://www.chess.com/game/live/146234598061"
+      },
+      "record": {
+        "win": 5217,
+        "loss": 3269,
+        "draw": 796
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2663,
+        "date": 1776233373
+      },
+      "lowest": {
+        "rating": 2621,
+        "date": 1776231302
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 60,
+        "score": 58
+      }
+    },
+    "username": "nochewycandy"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2554,
+        "date": 1777875445,
+        "rd": 172
+      },
+      "best": {
+        "rating": 2622,
+        "date": 1651729423,
+        "game": "https://www.chess.com/game/daily/246476524"
+      },
+      "record": {
+        "win": 761,
+        "loss": 4,
+        "draw": 6,
+        "time_per_move": 21181,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2373,
+        "date": 1776951258,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2390,
+        "date": 1772882726,
+        "game": "https://www.chess.com/game/live/167713228714"
+      },
+      "record": {
+        "win": 7,
+        "loss": 3,
+        "draw": 2
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2129,
+        "date": 1735035283,
+        "rd": 67
+      },
+      "best": {
+        "rating": 2367,
+        "date": 1688288667,
+        "game": "https://www.chess.com/game/live/109847453243"
+      },
+      "record": {
+        "win": 146,
+        "loss": 92,
+        "draw": 29
+      }
+    },
+    "fide": 2200,
+    "tactics": {
+      "highest": {
+        "rating": 2458,
+        "date": 1772975731
+      },
+      "lowest": {
+        "rating": 2270,
+        "date": 1773214401
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 36,
+        "score": 34
+      }
+    },
+    "username": "francisbegbie"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1833,
+        "date": 1777278662,
+        "rd": 92
+      },
+      "best": {
+        "rating": 2042,
+        "date": 1658636226,
+        "game": "https://www.chess.com/game/daily/409579259"
+      },
+      "record": {
+        "win": 99,
+        "loss": 27,
+        "draw": 1,
+        "time_per_move": 32117,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2469,
+        "date": 1777569099,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2484,
+        "date": 1777050616,
+        "game": "https://www.chess.com/game/live/167675589322"
+      },
+      "record": {
+        "win": 648,
+        "loss": 808,
+        "draw": 102
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3107,
+        "date": 1777867473,
+        "rd": 20
+      },
+      "best": {
+        "rating": 3276,
+        "date": 1775494864,
+        "game": "https://www.chess.com/game/live/147463220608"
+      },
+      "record": {
+        "win": 4104,
+        "loss": 4174,
+        "draw": 518
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2795,
+        "date": 1777392533,
+        "rd": 42
+      },
+      "best": {
+        "rating": 2798,
+        "date": 1775845528,
+        "game": "https://www.chess.com/game/live/145765920972"
+      },
+      "record": {
+        "win": 2356,
+        "loss": 2503,
+        "draw": 358
+      }
+    },
+    "fide": 2313,
+    "tactics": {
+      "highest": {
+        "rating": 2569,
+        "date": 1758562267
+      },
+      "lowest": {
+        "rating": 2316,
+        "date": 1773607517
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 68,
+        "score": 65
+      },
+      "daily": {
+        "total_attempts": 26,
+        "score": 24
+      }
+    },
+    "username": "Elfangm2"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2214,
+        "date": 1663843204,
+        "rd": 173
+      },
+      "best": {
+        "rating": 2214,
+        "date": 1609959249,
+        "game": "https://www.chess.com/game/daily/232093382"
+      },
+      "record": {
+        "win": 20,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 19601,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2937,
+        "date": 1775782565,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2944,
+        "date": 1701163624,
+        "game": "https://www.chess.com/game/live/73920241425"
+      },
+      "record": {
+        "win": 111,
+        "loss": 1,
+        "draw": 1
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2312,
+        "date": 1767650392,
+        "rd": 147
+      },
+      "best": {
+        "rating": 2324,
+        "date": 1753131141,
+        "game": "https://www.chess.com/game/live/140957013236"
+      },
+      "record": {
+        "win": 33,
+        "loss": 4,
+        "draw": 2
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2514,
+        "date": 1767650123,
+        "rd": 160
+      },
+      "best": {
+        "rating": 2514,
+        "date": 1645277621,
+        "game": "https://www.chess.com/game/live/2871683781"
+      },
+      "record": {
+        "win": 98,
+        "loss": 17,
+        "draw": 6
+      }
+    },
+    "fide": 2501,
+    "tactics": {
+      "highest": {
+        "rating": 2810,
+        "date": 1455957001
+      },
+      "lowest": {
+        "rating": 2810,
+        "date": 1455957001
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 71,
+        "score": 68
+      }
+    },
+    "username": "GutovAndrey"
+  },
+  {
+    "chess_bullet": {
+      "last": {
+        "rating": 1150,
+        "date": 1644035857,
+        "rd": 129
+      },
+      "best": {
+        "rating": 1150,
+        "date": 1644035857,
+        "game": "https://www.chess.com/game/live/37774774895"
+      },
+      "record": {
+        "win": 7,
+        "loss": 0,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 891,
+        "date": 1747268259,
+        "rd": 133
+      },
+      "best": {
+        "rating": 891,
+        "date": 1644035364,
+        "game": "https://www.chess.com/game/live/37773610563"
+      },
+      "record": {
+        "win": 6,
+        "loss": 1,
+        "draw": 0
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1631729613
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1631729613
+      }
+    },
+    "puzzle_rush": {},
+    "username": "FleursDeVermeille"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2000,
+        "date": 1776030441,
+        "rd": 350
+      },
+      "record": {
+        "win": 0,
+        "loss": 1,
+        "draw": 0,
+        "time_per_move": 99343,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2705,
+        "date": 1774465865,
+        "rd": 43
+      },
+      "best": {
+        "rating": 2756,
+        "date": 1695660468,
+        "game": "https://www.chess.com/game/live/42659923811"
+      },
+      "record": {
+        "win": 127,
+        "loss": 76,
+        "draw": 72
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3120,
+        "date": 1763759791,
+        "rd": 46
+      },
+      "best": {
+        "rating": 3227,
+        "date": 1605545718,
+        "game": "https://www.chess.com/game/live/5728329909"
+      },
+      "record": {
+        "win": 1649,
+        "loss": 1212,
+        "draw": 175
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3282,
+        "date": 1777390699,
+        "rd": 48
+      },
+      "best": {
+        "rating": 3321,
+        "date": 1776790720,
+        "game": "https://www.chess.com/game/live/171103826679"
+      },
+      "record": {
+        "win": 2734,
+        "loss": 1543,
+        "draw": 602
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2487,
+        "date": 1597255088
+      },
+      "lowest": {
+        "rating": 2487,
+        "date": 1597255088
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 74,
+        "score": 71
+      }
+    },
+    "username": "HansOnTwitch"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2774,
+        "date": 1774466070,
+        "rd": 41
+      },
+      "best": {
+        "rating": 2938,
+        "date": 1567214174,
+        "game": "https://www.chess.com/game/live/83091942821"
+      },
+      "record": {
+        "win": 177,
+        "loss": 63,
+        "draw": 176
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3140,
+        "date": 1763417566,
+        "rd": 47
+      },
+      "best": {
+        "rating": 3206,
+        "date": 1632155750,
+        "game": "https://www.chess.com/game/live/5927216153"
+      },
+      "record": {
+        "win": 962,
+        "loss": 456,
+        "draw": 187
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3278,
+        "date": 1777473991,
+        "rd": 35
+      },
+      "best": {
+        "rating": 3294,
+        "date": 1774619827,
+        "game": "https://www.chess.com/game/live/171104428207"
+      },
+      "record": {
+        "win": 2491,
+        "loss": 1055,
+        "draw": 769
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2867,
+        "date": 1476324243
+      },
+      "lowest": {
+        "rating": 2867,
+        "date": 1476324243
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 60,
+        "score": 57
+      }
+    },
+    "username": "GMWSO"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2103,
+        "date": 1775147316,
+        "rd": 110
+      },
+      "best": {
+        "rating": 2103,
+        "date": 1687378070,
+        "game": "https://www.chess.com/game/live/59978365417"
+      },
+      "record": {
+        "win": 83,
+        "loss": 86,
+        "draw": 11
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2100,
+        "date": 1777851234,
+        "rd": 35
+      },
+      "best": {
+        "rating": 2118,
+        "date": 1666731404,
+        "game": "https://www.chess.com/game/live/45472229763"
+      },
+      "record": {
+        "win": 2966,
+        "loss": 2593,
+        "draw": 114
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2069,
+        "date": 1777841743,
+        "rd": 60
+      },
+      "best": {
+        "rating": 2148,
+        "date": 1719764212,
+        "game": "https://www.chess.com/game/live/32297461381"
+      },
+      "record": {
+        "win": 3652,
+        "loss": 4644,
+        "draw": 291
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2361,
+        "date": 1756007200
+      },
+      "lowest": {
+        "rating": 2158,
+        "date": 1755582470
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 59,
+        "score": 56
+      }
+    },
+    "username": "PawnMarchDestroyer"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 400,
+        "date": 1726480187,
+        "rd": 350
+      },
+      "record": {
+        "win": 0,
+        "loss": 1,
+        "draw": 0,
+        "time_per_move": 46,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 847,
+        "date": 1775561350,
+        "rd": 87
+      },
+      "best": {
+        "rating": 898,
+        "date": 1756977183,
+        "game": "https://www.chess.com/game/live/142422309236"
+      },
+      "record": {
+        "win": 517,
+        "loss": 470,
+        "draw": 35
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 546,
+        "date": 1747735772,
+        "rd": 46
+      },
+      "best": {
+        "rating": 602,
+        "date": 1726480158,
+        "game": "https://www.chess.com/game/live/141934844067"
+      },
+      "record": {
+        "win": 94,
+        "loss": 86,
+        "draw": 3
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 327,
+        "date": 1735054338,
+        "rd": 159
+      },
+      "record": {
+        "win": 0,
+        "loss": 3,
+        "draw": 1
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1650540309
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1650540309
+      }
+    },
+    "puzzle_rush": {},
+    "username": "TTNdonal"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2239,
+        "date": 1770563021,
+        "rd": 103
+      },
+      "best": {
+        "rating": 2464,
+        "date": 1397136740,
+        "game": "https://www.chess.com/game/daily/84604826"
+      },
+      "record": {
+        "win": 73,
+        "loss": 11,
+        "draw": 4,
+        "time_per_move": 32755,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1231,
+        "date": 1444458214,
+        "rd": 230
+      },
+      "best": {
+        "rating": 1489,
+        "date": 1397073007,
+        "game": "https://www.chess.com/game/daily/87191830"
+      },
+      "record": {
+        "win": 1,
+        "loss": 2,
+        "draw": 0,
+        "time_per_move": 32755,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2839,
+        "date": 1761072306,
+        "rd": 42
+      },
+      "best": {
+        "rating": 2927,
+        "date": 1645902514,
+        "game": "https://www.chess.com/game/live/141332265952"
+      },
+      "record": {
+        "win": 201,
+        "loss": 67,
+        "draw": 209
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3307,
+        "date": 1777744345,
+        "rd": 37
+      },
+      "best": {
+        "rating": 3570,
+        "date": 1605136047,
+        "game": "https://www.chess.com/game/live/5710095242"
+      },
+      "record": {
+        "win": 16207,
+        "loss": 2305,
+        "draw": 1081
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3400,
+        "date": 1777429790,
+        "rd": 33
+      },
+      "best": {
+        "rating": 3454,
+        "date": 1769704880,
+        "game": "https://www.chess.com/game/live/162034628699"
+      },
+      "record": {
+        "win": 34414,
+        "loss": 5404,
+        "draw": 4266
+      }
+    },
+    "fide": 2814,
+    "tactics": {
+      "highest": {
+        "rating": 2730,
+        "date": 1389043258
+      },
+      "lowest": {
+        "rating": 2730,
+        "date": 1389043258
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 126,
+        "score": 123
+      }
+    },
+    "username": "Hikaru"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1801,
+        "date": 1777879337,
+        "rd": 185
+      },
+      "best": {
+        "rating": 2429,
+        "date": 1647066603,
+        "game": "https://www.chess.com/game/daily/390332879"
+      },
+      "record": {
+        "win": 28,
+        "loss": 1,
+        "draw": 0,
+        "time_per_move": 52082,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1800,
+        "date": 1646767803,
+        "rd": 163
+      },
+      "best": {
+        "rating": 2502,
+        "date": 1646767803,
+        "game": "https://www.chess.com/game/daily/389548617"
+      },
+      "record": {
+        "win": 19,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 52082,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2176,
+        "date": 1775888163,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2331,
+        "date": 1639352543,
+        "game": "https://www.chess.com/game/live/26516968677"
+      },
+      "record": {
+        "win": 402,
+        "loss": 11,
+        "draw": 1
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1599,
+        "date": 1759814828,
+        "rd": 187
+      },
+      "best": {
+        "rating": 2526,
+        "date": 1640154279,
+        "game": "https://www.chess.com/game/live/32574015897"
+      },
+      "record": {
+        "win": 36,
+        "loss": 1,
+        "draw": 1
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1880,
+        "date": 1759815286,
+        "rd": 175
+      },
+      "best": {
+        "rating": 2347,
+        "date": 1635745719,
+        "game": "https://www.chess.com/game/live/29484564883"
+      },
+      "record": {
+        "win": 108,
+        "loss": 4,
+        "draw": 1
+      }
+    },
+    "fide": 2236,
+    "tactics": {
+      "highest": {
+        "rating": 3990,
+        "date": 1777680492
+      },
+      "lowest": {
+        "rating": 3462,
+        "date": 1755759743
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 1237,
+        "score": 1234
+      }
+    },
+    "username": "JosephReidNZ"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2352,
+        "date": 1731707658,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2506,
+        "date": 1676308478,
+        "game": "https://www.chess.com/game/live/121104641243"
+      },
+      "record": {
+        "win": 8,
+        "loss": 9,
+        "draw": 7
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3358,
+        "date": 1777109607,
+        "rd": 34
+      },
+      "best": {
+        "rating": 3662,
+        "date": 1774537734,
+        "game": "https://www.chess.com/game/live/166459151760"
+      },
+      "record": {
+        "win": 14402,
+        "loss": 5527,
+        "draw": 910
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3153,
+        "date": 1777082253,
+        "rd": 38
+      },
+      "best": {
+        "rating": 3294,
+        "date": 1771265069,
+        "game": "https://www.chess.com/game/live/166432867390"
+      },
+      "record": {
+        "win": 1646,
+        "loss": 949,
+        "draw": 283
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 3170,
+        "date": 1760022695
+      },
+      "lowest": {
+        "rating": 2771,
+        "date": 1769094679
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 103,
+        "score": 100
+      },
+      "daily": {
+        "total_attempts": 66,
+        "score": 63
+      }
+    },
+    "username": "Philippians46"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2431,
+        "date": 1777828153,
+        "rd": 112
+      },
+      "best": {
+        "rating": 2572,
+        "date": 1644595956,
+        "game": "https://www.chess.com/game/daily/273809102"
+      },
+      "record": {
+        "win": 290,
+        "loss": 29,
+        "draw": 59,
+        "time_per_move": 30931,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2069,
+        "date": 1775818441,
+        "rd": 282
+      },
+      "best": {
+        "rating": 2069,
+        "date": 1775818441,
+        "game": "https://www.chess.com/game/daily/938041277"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 30931,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2087,
+        "date": 1762980500,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2092,
+        "date": 1613857173,
+        "game": "https://www.chess.com/game/live/7594900191"
+      },
+      "record": {
+        "win": 2,
+        "loss": 2,
+        "draw": 1
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2077,
+        "date": 1743365678,
+        "rd": 88
+      },
+      "best": {
+        "rating": 2361,
+        "date": 1613851527,
+        "game": "https://www.chess.com/game/live/7590166767"
+      },
+      "record": {
+        "win": 116,
+        "loss": 68,
+        "draw": 1
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2531,
+        "date": 1777821955,
+        "rd": 25
+      },
+      "best": {
+        "rating": 2562,
+        "date": 1757013859,
+        "game": "https://www.chess.com/game/live/5250751989"
+      },
+      "record": {
+        "win": 4012,
+        "loss": 2844,
+        "draw": 441
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2570,
+        "date": 1758681810
+      },
+      "lowest": {
+        "rating": 2370,
+        "date": 1761027239
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 41,
+        "score": 39
+      }
+    },
+    "username": "IMUffeVinther-Schou"
+  },
+  {
+    "chess_bullet": {
+      "last": {
+        "rating": 3602,
+        "date": 1774546196,
+        "rd": 21
+      },
+      "best": {
+        "rating": 3602,
+        "date": 1774546196,
+        "game": "https://www.chess.com/game/live/166466031882"
+      },
+      "record": {
+        "win": 1093,
+        "loss": 207,
+        "draw": 34
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2893,
+        "date": 1761853970,
+        "rd": 48
+      },
+      "best": {
+        "rating": 2900,
+        "date": 1761826069,
+        "game": "https://www.chess.com/game/live/142494919968"
+      },
+      "record": {
+        "win": 84,
+        "loss": 17,
+        "draw": 9
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2330,
+        "date": 1777838262
+      },
+      "lowest": {
+        "rating": 1773,
+        "date": 1774183093
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 65,
+        "score": 62
+      }
+    },
+    "username": "ArkadiiKhromaev"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1678,
+        "date": 1777713923,
+        "rd": 81
+      },
+      "best": {
+        "rating": 1957,
+        "date": 1754406680,
+        "game": "https://www.chess.com/game/daily/823915492"
+      },
+      "record": {
+        "win": 751,
+        "loss": 599,
+        "draw": 67,
+        "time_per_move": 31583,
+        "timeout_percent": 60
+      },
+      "tournament": {
+        "points": 514,
+        "withdraw": 20,
+        "count": 1,
+        "highest_finish": 1
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1795,
+        "date": 1773257103,
+        "rd": 83
+      },
+      "best": {
+        "rating": 1916,
+        "date": 1755510397,
+        "game": "https://www.chess.com/game/daily/814615072"
+      },
+      "record": {
+        "win": 236,
+        "loss": 111,
+        "draw": 14,
+        "time_per_move": 31583,
+        "timeout_percent": 0
+      },
+      "tournament": {
+        "points": 514,
+        "withdraw": 20,
+        "count": 1,
+        "highest_finish": 1
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2383,
+        "date": 1777161659,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2384,
+        "date": 1736624328,
+        "game": "https://www.chess.com/game/live/6237403015"
+      },
+      "record": {
+        "win": 252,
+        "loss": 172,
+        "draw": 62
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3038,
+        "date": 1774499613,
+        "rd": 39
+      },
+      "best": {
+        "rating": 3081,
+        "date": 1774132411,
+        "game": "https://www.chess.com/game/live/101517110715"
+      },
+      "record": {
+        "win": 3471,
+        "loss": 2854,
+        "draw": 350
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2999,
+        "date": 1777324751,
+        "rd": 35
+      },
+      "best": {
+        "rating": 3042,
+        "date": 1774472868,
+        "game": "https://www.chess.com/game/live/167685482014"
+      },
+      "record": {
+        "win": 807,
+        "loss": 619,
+        "draw": 127
+      }
+    },
+    "fide": 2442,
+    "tactics": {
+      "highest": {
+        "rating": 2955,
+        "date": 1760044715
+      },
+      "lowest": {
+        "rating": 2576,
+        "date": 1760060764
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 192,
+        "score": 189
+      }
+    },
+    "username": "el008"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2024,
+        "date": 1777833044,
+        "rd": 80
+      },
+      "best": {
+        "rating": 2127,
+        "date": 1747230782,
+        "game": "https://www.chess.com/game/daily/805732648"
+      },
+      "record": {
+        "win": 520,
+        "loss": 687,
+        "draw": 160,
+        "time_per_move": 42168,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2441,
+        "date": 1770296501,
+        "rd": 115
+      },
+      "best": {
+        "rating": 2449,
+        "date": 1762545293,
+        "game": "https://www.chess.com/game/daily/812220966"
+      },
+      "record": {
+        "win": 65,
+        "loss": 1,
+        "draw": 5,
+        "time_per_move": 42168,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1802,
+        "date": 1773785665,
+        "rd": 49
+      },
+      "best": {
+        "rating": 1850,
+        "date": 1736804322,
+        "game": "https://www.chess.com/game/live/130175922215"
+      },
+      "record": {
+        "win": 1336,
+        "loss": 1344,
+        "draw": 136
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 1907,
+        "date": 1777899403,
+        "rd": 13
+      },
+      "best": {
+        "rating": 2056,
+        "date": 1774378428,
+        "game": "https://www.chess.com/game/live/106700469685"
+      },
+      "record": {
+        "win": 39189,
+        "loss": 37694,
+        "draw": 3019
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 1959,
+        "date": 1774568446,
+        "rd": 52
+      },
+      "best": {
+        "rating": 2093,
+        "date": 1757631819,
+        "game": "https://www.chess.com/game/live/115316880301"
+      },
+      "record": {
+        "win": 3387,
+        "loss": 3257,
+        "draw": 356
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 2018,
+        "date": 1763832409
+      },
+      "lowest": {
+        "rating": 1594,
+        "date": 1758835421
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 38,
+        "score": 35
+      }
+    },
+    "username": "AbdallahalKordi"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 613,
+        "date": 1776335738,
+        "rd": 55
+      },
+      "best": {
+        "rating": 714,
+        "date": 1754453926,
+        "game": "https://www.chess.com/game/live/142136614958"
+      },
+      "record": {
+        "win": 355,
+        "loss": 315,
+        "draw": 63
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 477,
+        "date": 1756692407,
+        "rd": 247
+      },
+      "record": {
+        "win": 0,
+        "loss": 1,
+        "draw": 0
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 453,
+        "date": 1756225399,
+        "rd": 164
+      },
+      "best": {
+        "rating": 700,
+        "date": 1740059914,
+        "game": "https://www.chess.com/game/live/51722487593"
+      },
+      "record": {
+        "win": 5,
+        "loss": 4,
+        "draw": 0
+      }
+    },
+    "fide": 0,
+    "tactics": {
+      "highest": {
+        "rating": 550,
+        "date": 1757594780
+      },
+      "lowest": {
+        "rating": 323,
+        "date": 1756630476
+      }
+    },
+    "puzzle_rush": {},
+    "username": "rajatidur12"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1544,
+        "date": 1772239315,
+        "rd": 113
+      },
+      "best": {
+        "rating": 1875,
+        "date": 1583400894,
+        "game": "https://www.chess.com/game/daily/226750270"
+      },
+      "record": {
+        "win": 661,
+        "loss": 240,
+        "draw": 40,
+        "time_per_move": 57734,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 1379,
+        "date": 1712436924,
+        "rd": 185
+      },
+      "best": {
+        "rating": 1497,
+        "date": 1587197907,
+        "game": "https://www.chess.com/game/daily/252314538"
+      },
+      "record": {
+        "win": 5,
+        "loss": 2,
+        "draw": 0,
+        "time_per_move": 57734,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2966,
+        "date": 1777125096,
+        "rd": 49
+      },
+      "best": {
+        "rating": 2966,
+        "date": 1704794387,
+        "game": "https://www.chess.com/game/live/98532272063"
+      },
+      "record": {
+        "win": 58,
+        "loss": 14,
+        "draw": 3
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3233,
+        "date": 1777901424,
+        "rd": 22
+      },
+      "best": {
+        "rating": 3278,
+        "date": 1777850533,
+        "game": "https://www.chess.com/game/live/148292000157"
+      },
+      "record": {
+        "win": 24426,
+        "loss": 17769,
+        "draw": 2294
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3150,
+        "date": 1777897616,
+        "rd": 39
+      },
+      "best": {
+        "rating": 3150,
+        "date": 1777897616,
+        "game": "https://www.chess.com/game/live/166324850480"
+      },
+      "record": {
+        "win": 6021,
+        "loss": 7286,
+        "draw": 1154
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 400,
+        "date": 1320689006
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1320689006
+      }
+    },
+    "puzzle_rush": {},
+    "username": "ManuDavid2910"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1898,
+        "date": 1763057604,
+        "rd": 82
+      },
+      "best": {
+        "rating": 2221,
+        "date": 1429566178,
+        "game": "https://www.chess.com/game/daily/109628630"
+      },
+      "record": {
+        "win": 32,
+        "loss": 14,
+        "draw": 2,
+        "time_per_move": 19833,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2671,
+        "date": 1774465865,
+        "rd": 46
+      },
+      "best": {
+        "rating": 2838,
+        "date": 1598117971,
+        "game": "https://www.chess.com/game/live/39644388335"
+      },
+      "record": {
+        "win": 176,
+        "loss": 75,
+        "draw": 143
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3192,
+        "date": 1767464580,
+        "rd": 32
+      },
+      "best": {
+        "rating": 3249,
+        "date": 1767460598,
+        "game": "https://www.chess.com/game/live/6007385935"
+      },
+      "record": {
+        "win": 1208,
+        "loss": 609,
+        "draw": 158
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3148,
+        "date": 1777601930,
+        "rd": 45
+      },
+      "best": {
+        "rating": 3251,
+        "date": 1769118675,
+        "game": "https://www.chess.com/game/live/171099028477"
+      },
+      "record": {
+        "win": 3271,
+        "loss": 978,
+        "draw": 746
+      }
+    },
+    "fide": 2550,
+    "tactics": {
+      "highest": {
+        "rating": 2870,
+        "date": 1760408941
+      },
+      "lowest": {
+        "rating": 2776,
+        "date": 1760045828
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 148,
+        "score": 145
+      }
+    },
+    "username": "jefferyx"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 316,
+        "date": 1776721128,
+        "rd": 108
+      },
+      "best": {
+        "rating": 865,
+        "date": 1646736603,
+        "game": "https://www.chess.com/game/daily/389382571"
+      },
+      "record": {
+        "win": 17,
+        "loss": 89,
+        "draw": 0,
+        "time_per_move": 59319,
+        "timeout_percent": 70
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 912,
+        "date": 1773988058,
+        "rd": 264
+      },
+      "best": {
+        "rating": 912,
+        "date": 1731438840,
+        "game": "https://www.chess.com/game/daily/708614757"
+      },
+      "record": {
+        "win": 1,
+        "loss": 3,
+        "draw": 0,
+        "time_per_move": 59319,
+        "timeout_percent": 100
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 1588,
+        "date": 1770400436,
+        "rd": 118
+      },
+      "best": {
+        "rating": 1588,
+        "date": 1770399676,
+        "game": "https://www.chess.com/game/live/147588942446"
+      },
+      "record": {
+        "win": 490,
+        "loss": 396,
+        "draw": 78
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2392,
+        "date": 1777829382,
+        "rd": 40
+      },
+      "best": {
+        "rating": 2511,
+        "date": 1773079556,
+        "game": "https://www.chess.com/game/live/149165907119"
+      },
+      "record": {
+        "win": 2804,
+        "loss": 808,
+        "draw": 83
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2055,
+        "date": 1777830382,
+        "rd": 74
+      },
+      "best": {
+        "rating": 2071,
+        "date": 1777830007,
+        "game": "https://www.chess.com/game/live/126991224849"
+      },
+      "record": {
+        "win": 346,
+        "loss": 145,
+        "draw": 12
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 2274,
+        "date": 1774771430
+      },
+      "lowest": {
+        "rating": 2040,
+        "date": 1774805370
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 78,
+        "score": 75
+      }
+    },
+    "username": "Demchenko_Timofey"
+  },
+  {
+    "chess_rapid": {
+      "last": {
+        "rating": 2682,
+        "date": 1739820009,
+        "rd": 46
+      },
+      "best": {
+        "rating": 2732,
+        "date": 1559751834,
+        "game": "https://www.chess.com/game/live/89654474619"
+      },
+      "record": {
+        "win": 112,
+        "loss": 75,
+        "draw": 45
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 3203,
+        "date": 1751171678,
+        "rd": 47
+      },
+      "best": {
+        "rating": 3265,
+        "date": 1618295002,
+        "game": "https://www.chess.com/game/live/5860367635"
+      },
+      "record": {
+        "win": 3832,
+        "loss": 2666,
+        "draw": 402
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 3251,
+        "date": 1777675759,
+        "rd": 47
+      },
+      "best": {
+        "rating": 3251,
+        "date": 1775577838,
+        "game": "https://www.chess.com/game/live/62752184069"
+      },
+      "record": {
+        "win": 2944,
+        "loss": 1505,
+        "draw": 515
+      }
+    },
+    "tactics": {
+      "highest": {
+        "rating": 1606,
+        "date": 1542762877
+      },
+      "lowest": {
+        "rating": 1606,
+        "date": 1542762877
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 184,
+        "score": 181
+      }
+    },
+    "username": "spicycaterpillar"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 797,
+        "date": 1770993491,
+        "rd": 91
+      },
+      "best": {
+        "rating": 797,
+        "date": 1766914598,
+        "game": "https://www.chess.com/game/daily/798090719"
+      },
+      "record": {
+        "win": 23,
+        "loss": 17,
+        "draw": 1,
+        "time_per_move": 15310,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 674,
+        "date": 1749265955,
+        "rd": 308
+      },
+      "best": {
+        "rating": 674,
+        "date": 1749265955,
+        "game": "https://www.chess.com/game/daily/819184796"
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 15310,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 749,
+        "date": 1773855500,
+        "rd": 61
+      },
+      "best": {
+        "rating": 759,
+        "date": 1771328935,
+        "game": "https://www.chess.com/game/live/164813700918"
+      },
+      "record": {
+        "win": 218,
+        "loss": 162,
+        "draw": 25
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 576,
+        "date": 1772705772,
+        "rd": 37
+      },
+      "best": {
+        "rating": 576,
+        "date": 1772705772,
+        "game": "https://www.chess.com/game/live/165535468722"
+      },
+      "record": {
+        "win": 58,
+        "loss": 44,
+        "draw": 6
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 418,
+        "date": 1773492920,
+        "rd": 43
+      },
+      "best": {
+        "rating": 410,
+        "date": 1773390792,
+        "game": "https://www.chess.com/game/live/165881925038"
+      },
+      "record": {
+        "win": 41,
+        "loss": 29,
+        "draw": 6
+      }
+    },
+    "fide": 1250,
+    "tactics": {
+      "highest": {
+        "rating": 3968,
+        "date": 1776682903
+      },
+      "lowest": {
+        "rating": 416,
+        "date": 1769227695
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 33,
+        "score": 30
+      }
+    },
+    "username": "MaGa_BeLiY"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 1667,
+        "date": 1777527819,
+        "rd": 154
+      },
+      "best": {
+        "rating": 1774,
+        "date": 1666254733,
+        "game": "https://www.chess.com/game/daily/255390626"
+      },
+      "record": {
+        "win": 32,
+        "loss": 4,
+        "draw": 1,
+        "time_per_move": 29228,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 509,
+        "date": 1710150671,
+        "rd": 311
+      },
+      "record": {
+        "win": 1,
+        "loss": 0,
+        "draw": 1,
+        "time_per_move": 29228,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2192,
+        "date": 1777838672,
+        "rd": 34
+      },
+      "best": {
+        "rating": 2486,
+        "date": 1668964907,
+        "game": "https://www.chess.com/game/live/5847496066"
+      },
+      "record": {
+        "win": 383,
+        "loss": 278,
+        "draw": 66
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2613,
+        "date": 1777060695,
+        "rd": 48
+      },
+      "best": {
+        "rating": 2778,
+        "date": 1638432058,
+        "game": "https://www.chess.com/game/live/32170796249"
+      },
+      "record": {
+        "win": 1654,
+        "loss": 1533,
+        "draw": 234
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2848,
+        "date": 1777878515,
+        "rd": 22
+      },
+      "best": {
+        "rating": 2949,
+        "date": 1774206192,
+        "game": "https://www.chess.com/game/live/142398856284"
+      },
+      "record": {
+        "win": 12720,
+        "loss": 13419,
+        "draw": 2892
+      }
+    },
+    "fide": 2317,
+    "tactics": {
+      "highest": {
+        "rating": 2354,
+        "date": 1763375748
+      },
+      "lowest": {
+        "rating": 2091,
+        "date": 1765207605
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 81,
+        "score": 78
+      }
+    },
+    "username": "Hope_6"
+  },
+  {
+    "chess_daily": {
+      "last": {
+        "rating": 2640,
+        "date": 1777872752,
+        "rd": 177
+      },
+      "record": {
+        "win": 6,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 6801,
+        "timeout_percent": 0
+      }
+    },
+    "chess960_daily": {
+      "last": {
+        "rating": 2396,
+        "date": 1777817188,
+        "rd": 187
+      },
+      "best": {
+        "rating": 2396,
+        "date": 1777817188,
+        "game": "https://www.chess.com/game/daily/959840343"
+      },
+      "record": {
+        "win": 4,
+        "loss": 0,
+        "draw": 0,
+        "time_per_move": 6801,
+        "timeout_percent": 0
+      }
+    },
+    "chess_rapid": {
+      "last": {
+        "rating": 2345,
+        "date": 1777864607,
+        "rd": 33
+      },
+      "best": {
+        "rating": 2400,
+        "date": 1777555516,
+        "game": "https://www.chess.com/game/live/167953186326"
+      },
+      "record": {
+        "win": 72,
+        "loss": 30,
+        "draw": 6
+      }
+    },
+    "chess_bullet": {
+      "last": {
+        "rating": 2582,
+        "date": 1777901396,
+        "rd": 22
+      },
+      "best": {
+        "rating": 2667,
+        "date": 1777645874,
+        "game": "https://www.chess.com/game/live/168041709444"
+      },
+      "record": {
+        "win": 131,
+        "loss": 166,
+        "draw": 17
+      }
+    },
+    "chess_blitz": {
+      "last": {
+        "rating": 2536,
+        "date": 1777900206,
+        "rd": 22
+      },
+      "best": {
+        "rating": 2591,
+        "date": 1777616316,
+        "game": "https://www.chess.com/game/live/167931903326"
+      },
+      "record": {
+        "win": 151,
+        "loss": 146,
+        "draw": 19
+      }
+    },
+    "fide": 1713,
+    "tactics": {
+      "highest": {
+        "rating": 2184,
+        "date": 1777688786
+      },
+      "lowest": {
+        "rating": 400,
+        "date": 1776268374
+      }
+    },
+    "puzzle_rush": {
+      "best": {
+        "total_attempts": 37,
+        "score": 36
+      }
+    },
+    "username": "Halfish_9000"
+  }
+]
