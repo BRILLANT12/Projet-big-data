@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Ingestion",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/ingestion/ingest_ucl.py",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Formatting (Spark)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/formatting/formatting_spark.py",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Combination (Spark)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/combination/combination_spark.py",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Indexing (Elastic)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/indexing/indexing_elastic.py",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal"
+    }
+  ]
+}
